@@ -1,0 +1,68 @@
+ekans_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+tail_tip
+  rotate: false
+  xy: 393, 789
+  size: 196, 194
+  orig: 196, 194
+  offset: 0, 0
+  index: -1
+coil1
+  rotate: false
+  xy: 995, 789
+  size: 438, 150
+  orig: 438, 150
+  offset: 0, 0
+  index: -1
+coil2
+  rotate: false
+  xy: 1435, 789
+  size: 330, 130
+  orig: 330, 130
+  offset: 0, 0
+  index: -1
+neck
+  rotate: false
+  xy: 897, 1
+  size: 216, 496
+  orig: 216, 496
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1115, 1
+  size: 438, 346
+  orig: 438, 346
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1, 789
+  size: 390, 214
+  orig: 390, 214
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 591, 789
+  size: 402, 176
+  orig: 402, 176
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1555, 1
+  size: 390, 226
+  orig: 390, 226
+  offset: 0, 0
+  index: -1

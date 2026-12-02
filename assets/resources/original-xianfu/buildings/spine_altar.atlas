@@ -1,0 +1,103 @@
+spine_altar.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+base_lv1
+  rotate: false
+  xy: 1, 1043
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: 0
+body_lv1
+  rotate: false
+  xy: 597, 637
+  size: 458, 232
+  orig: 458, 232
+  offset: 0, 0
+  index: 0
+fx
+  rotate: false
+  xy: 1, 1
+  size: 610, 634
+  orig: 610, 634
+  offset: 0, 0
+  index: 0
+base_lv2
+  rotate: false
+  xy: 1863, 879
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: 0
+glow_lv2
+  rotate: false
+  xy: 573, 879
+  size: 466, 142
+  orig: 466, 142
+  offset: 0, 0
+  index: 0
+body_lv2
+  rotate: false
+  xy: 1229, 1
+  size: 522, 258
+  orig: 522, 258
+  offset: 0, 0
+  index: 0
+ring_lv2
+  rotate: false
+  xy: 1521, 637
+  size: 414, 170
+  orig: 414, 170
+  offset: 0, 0
+  index: 0
+deco_lv2
+  rotate: false
+  xy: 101, 1043
+  size: 414, 86
+  orig: 414, 86
+  offset: 0, 0
+  index: 0
+base_lv3
+  rotate: false
+  xy: 1041, 879
+  size: 122, 122
+  orig: 122, 122
+  offset: 0, 0
+  index: 0
+glow_lv3
+  rotate: false
+  xy: 1, 879
+  size: 570, 162
+  orig: 570, 162
+  offset: 0, 0
+  index: 0
+body_lv3
+  rotate: false
+  xy: 613, 1
+  size: 614, 284
+  orig: 614, 284
+  offset: 0, 0
+  index: 0
+ring_lv3
+  rotate: false
+  xy: 1, 637
+  size: 594, 240
+  orig: 594, 240
+  offset: 0, 0
+  index: 0
+ring2_lv3
+  rotate: false
+  xy: 1057, 637
+  size: 462, 186
+  orig: 462, 186
+  offset: 0, 0
+  index: 0
+deco_lv3
+  rotate: false
+  xy: 1165, 879
+  size: 696, 122
+  orig: 696, 122
+  offset: 0, 0
+  index: 0

@@ -1,0 +1,96 @@
+pikachu_t3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 700, 616
+  orig: 700, 616
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1831, 1
+  size: 192, 188
+  orig: 192, 188
+  offset: 0, 0
+  index: -1
+wing_far
+  rotate: false
+  xy: 1103, 1
+  size: 386, 260
+  orig: 386, 260
+  offset: 0, 0
+  index: -1
+foot_l
+  rotate: false
+  xy: 1065, 619
+  size: 67, 94
+  orig: 67, 94
+  offset: 0, 0
+  index: -1
+foot_r
+  rotate: false
+  xy: 1134, 619
+  size: 67, 94
+  orig: 67, 94
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 703, 1
+  size: 398, 410
+  orig: 398, 410
+  offset: 0, 0
+  index: -1
+wing_near
+  rotate: false
+  xy: 1491, 1
+  size: 338, 228
+  orig: 338, 228
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 969, 619
+  size: 94, 98
+  orig: 94, 98
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1, 619
+  size: 286, 156
+  orig: 286, 156
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 865, 619
+  size: 102, 108
+  orig: 102, 108
+  offset: 0, 0
+  index: -1
+halo
+  rotate: false
+  xy: 1203, 619
+  size: 254, 92
+  orig: 254, 92
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 577, 619
+  size: 286, 130
+  orig: 286, 130
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 289, 619
+  size: 286, 156
+  orig: 286, 156
+  offset: 0, 0
+  index: -1

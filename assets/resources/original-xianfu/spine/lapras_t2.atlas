@@ -1,0 +1,75 @@
+lapras_t2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 924, 812
+  orig: 924, 812
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1495, 1
+  size: 237, 230
+  orig: 237, 230
+  offset: 0, 0
+  index: -1
+flipper_far
+  rotate: false
+  xy: 389, 815
+  size: 160, 198
+  orig: 160, 198
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 927, 1
+  size: 566, 410
+  orig: 566, 410
+  offset: 0, 0
+  index: -1
+shell
+  rotate: false
+  xy: 1, 815
+  size: 386, 204
+  orig: 386, 204
+  offset: 0, 0
+  index: -1
+flipper_near
+  rotate: false
+  xy: 1734, 1
+  size: 194, 224
+  orig: 194, 224
+  offset: 0, 0
+  index: -1
+horn
+  rotate: false
+  xy: 1207, 815
+  size: 100, 172
+  orig: 100, 172
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 551, 815
+  size: 326, 194
+  orig: 326, 194
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1309, 815
+  size: 326, 168
+  orig: 326, 168
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 879, 815
+  size: 326, 194
+  orig: 326, 194
+  offset: 0, 0
+  index: -1

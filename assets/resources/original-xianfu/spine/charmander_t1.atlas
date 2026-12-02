@@ -1,0 +1,96 @@
+charmander_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1785, 1
+  size: 254, 318
+  orig: 254, 318
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 1, 789
+  size: 98, 212
+  orig: 98, 212
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 101, 789
+  size: 98, 212
+  orig: 98, 212
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1393, 1
+  size: 390, 346
+  orig: 390, 346
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 521, 789
+  size: 98, 186
+  orig: 98, 186
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 621, 789
+  size: 98, 186
+  orig: 98, 186
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 1183, 789
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 897, 1
+  size: 494, 474
+  orig: 494, 474
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 721, 789
+  size: 318, 160
+  orig: 318, 160
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 1041, 789
+  size: 140, 142
+  orig: 140, 142
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1313, 789
+  size: 318, 126
+  orig: 318, 126
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 201, 789
+  size: 318, 190
+  orig: 318, 190
+  offset: 0, 0
+  index: -1

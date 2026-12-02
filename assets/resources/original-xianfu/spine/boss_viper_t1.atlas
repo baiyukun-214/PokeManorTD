@@ -1,0 +1,89 @@
+boss_viper_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 1200, 1052
+  orig: 1200, 1052
+  offset: 0, 0
+  index: -1
+tail_tip
+  rotate: false
+  xy: 1295, 1055
+  size: 150, 146
+  orig: 150, 146
+  offset: 0, 0
+  index: -1
+coil1
+  rotate: false
+  xy: 819, 1055
+  size: 474, 158
+  orig: 474, 158
+  offset: 0, 0
+  index: -1
+coil2
+  rotate: false
+  xy: 1, 1243
+  size: 358, 142
+  orig: 358, 142
+  offset: 0, 0
+  index: -1
+neck
+  rotate: false
+  xy: 1203, 1
+  size: 232, 616
+  orig: 232, 616
+  offset: 0, 0
+  index: -1
+horn_l
+  rotate: false
+  xy: 717, 1055
+  size: 100, 170
+  orig: 100, 170
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1437, 1
+  size: 406, 296
+  orig: 406, 296
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 359, 1055
+  size: 356, 178
+  orig: 356, 178
+  offset: 0, 0
+  index: -1
+horn_r
+  rotate: false
+  xy: 1845, 1
+  size: 110, 188
+  orig: 110, 188
+  offset: 0, 0
+  index: -1
+crown
+  rotate: false
+  xy: 361, 1243
+  size: 146, 90
+  orig: 146, 90
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1447, 1055
+  size: 364, 146
+  orig: 364, 146
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1, 1055
+  size: 356, 186
+  orig: 356, 186
+  offset: 0, 0
+  index: -1

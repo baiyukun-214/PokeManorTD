@@ -1,0 +1,61 @@
+oddish_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+foot_l
+  rotate: false
+  xy: 1273, 789
+  size: 114, 108
+  orig: 114, 108
+  offset: 0, 0
+  index: -1
+foot_r
+  rotate: false
+  xy: 1389, 789
+  size: 114, 108
+  orig: 114, 108
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 897, 1
+  size: 598, 554
+  orig: 598, 554
+  offset: 0, 0
+  index: -1
+sprout
+  rotate: false
+  xy: 1497, 1
+  size: 214, 312
+  orig: 214, 312
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 425, 789
+  size: 422, 168
+  orig: 422, 168
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 849, 789
+  size: 422, 126
+  orig: 422, 126
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1, 789
+  size: 422, 204
+  orig: 422, 204
+  offset: 0, 0
+  index: -1

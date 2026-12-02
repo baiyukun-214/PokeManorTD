@@ -1,0 +1,103 @@
+growlithe_t2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1, 789
+  size: 356, 356
+  orig: 356, 356
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 852, 789
+  size: 98, 244
+  orig: 98, 244
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 952, 789
+  size: 98, 244
+  orig: 98, 244
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1340, 1
+  size: 495, 386
+  orig: 495, 386
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 1052, 789
+  size: 98, 214
+  orig: 98, 214
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 1152, 789
+  size: 98, 214
+  orig: 98, 214
+  offset: 0, 0
+  index: -1
+ruff
+  rotate: false
+  xy: 359, 789
+  size: 491, 266
+  orig: 491, 266
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 287, 1147
+  size: 112, 112
+  orig: 112, 112
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 897, 1
+  size: 441, 424
+  orig: 441, 424
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1538, 789
+  size: 284, 144
+  orig: 284, 144
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 1824, 789
+  size: 122, 122
+  orig: 122, 122
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1, 1147
+  size: 284, 115
+  orig: 284, 115
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1252, 789
+  size: 284, 168
+  orig: 284, 168
+  offset: 0, 0
+  index: -1

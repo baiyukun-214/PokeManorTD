@@ -1,0 +1,96 @@
+vulpix_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1, 789
+  size: 382, 276
+  orig: 382, 276
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 385, 789
+  size: 90, 194
+  orig: 90, 194
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 477, 789
+  size: 90, 194
+  orig: 90, 194
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1349, 1
+  size: 358, 318
+  orig: 358, 318
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 1185, 789
+  size: 90, 170
+  orig: 90, 170
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 1277, 789
+  size: 90, 170
+  orig: 90, 170
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 741, 789
+  size: 150, 180
+  orig: 150, 180
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 897, 1
+  size: 450, 435
+  orig: 450, 435
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1369, 789
+  size: 290, 146
+  orig: 290, 146
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 569, 789
+  size: 170, 184
+  orig: 170, 184
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1661, 789
+  size: 290, 116
+  orig: 290, 116
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 893, 789
+  size: 290, 172
+  orig: 290, 172
+  offset: 0, 0
+  index: -1

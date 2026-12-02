@@ -1,0 +1,124 @@
+spine_center.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+base_lv1
+  rotate: false
+  xy: 237, 1215
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: 0
+back_lv1
+  rotate: false
+  xy: 781, 1215
+  size: 464, 52
+  orig: 464, 52
+  offset: 0, 0
+  index: 0
+body_lv1
+  rotate: false
+  xy: 1, 751
+  size: 314, 264
+  orig: 314, 264
+  offset: 0, 0
+  index: 0
+fx
+  rotate: false
+  xy: 639, 1
+  size: 610, 634
+  orig: 610, 634
+  offset: 0, 0
+  index: 0
+base_lv2
+  rotate: false
+  xy: 125, 1215
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: 0
+back_lv2
+  rotate: false
+  xy: 707, 1017
+  size: 122, 172
+  orig: 122, 172
+  offset: 0, 0
+  index: 0
+body_lv2
+  rotate: false
+  xy: 1251, 1
+  size: 488, 420
+  orig: 488, 420
+  offset: 0, 0
+  index: 0
+smoke_lv2
+  rotate: false
+  xy: 1441, 1017
+  size: 62, 126
+  orig: 62, 126
+  offset: 0, 0
+  index: 0
+deco_lv2
+  rotate: false
+  xy: 337, 1215
+  size: 442, 98
+  orig: 442, 98
+  offset: 0, 0
+  index: 0
+glow_lv2
+  rotate: false
+  xy: 1505, 1017
+  size: 430, 126
+  orig: 430, 126
+  offset: 0, 0
+  index: 0
+base_lv3
+  rotate: false
+  xy: 1, 1215
+  size: 122, 122
+  orig: 122, 122
+  offset: 0, 0
+  index: 0
+back_lv3
+  rotate: false
+  xy: 1, 1017
+  size: 704, 196
+  orig: 704, 196
+  offset: 0, 0
+  index: 0
+glow_lv3
+  rotate: false
+  xy: 831, 1017
+  size: 538, 150
+  orig: 538, 150
+  offset: 0, 0
+  index: 0
+body_lv3
+  rotate: false
+  xy: 1, 1
+  size: 636, 748
+  orig: 636, 748
+  offset: 0, 0
+  index: 0
+smoke_lv3
+  rotate: false
+  xy: 1371, 1017
+  size: 68, 138
+  orig: 68, 138
+  offset: 0, 0
+  index: 0
+ring_lv3
+  rotate: false
+  xy: 897, 751
+  size: 594, 240
+  orig: 594, 240
+  offset: 0, 0
+  index: 0
+deco_lv3
+  rotate: false
+  xy: 317, 751
+  size: 578, 258
+  orig: 578, 258
+  offset: 0, 0
+  index: 0

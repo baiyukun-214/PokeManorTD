@@ -1,0 +1,103 @@
+squirtle_t2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1, 789
+  size: 296, 296
+  orig: 296, 296
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 807, 789
+  size: 94, 243
+  orig: 94, 243
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 903, 789
+  size: 94, 243
+  orig: 94, 243
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1353, 1
+  size: 454, 358
+  orig: 454, 358
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 999, 789
+  size: 94, 214
+  orig: 94, 214
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 1095, 789
+  size: 94, 214
+  orig: 94, 214
+  offset: 0, 0
+  index: -1
+ruff
+  rotate: false
+  xy: 299, 789
+  size: 506, 274
+  orig: 506, 274
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 297, 1087
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 897, 1
+  size: 454, 438
+  orig: 454, 438
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1487, 789
+  size: 294, 148
+  orig: 294, 148
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 1783, 789
+  size: 126, 128
+  orig: 126, 128
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1, 1087
+  size: 294, 118
+  orig: 294, 118
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1191, 789
+  size: 294, 174
+  orig: 294, 174
+  offset: 0, 0
+  index: -1

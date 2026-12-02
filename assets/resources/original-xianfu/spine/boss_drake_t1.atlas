@@ -1,0 +1,124 @@
+boss_drake_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 726, 638
+  orig: 726, 638
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 729, 1
+  size: 460, 582
+  orig: 460, 582
+  offset: 0, 0
+  index: -1
+wing_far
+  rotate: false
+  xy: 1, 641
+  size: 610, 478
+  orig: 610, 478
+  offset: 0, 0
+  index: -1
+wing_near
+  rotate: false
+  xy: 1191, 1
+  size: 674, 530
+  orig: 674, 530
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 1641, 641
+  size: 110, 278
+  orig: 110, 278
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 1753, 641
+  size: 110, 278
+  orig: 110, 278
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 613, 641
+  size: 582, 430
+  orig: 582, 430
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 612, 1121
+  size: 110, 246
+  orig: 110, 246
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 724, 1121
+  size: 110, 246
+  orig: 110, 246
+  offset: 0, 0
+  index: -1
+ruff
+  rotate: false
+  xy: 1, 1121
+  size: 493, 268
+  orig: 493, 268
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 836, 1121
+  size: 154, 208
+  orig: 154, 208
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1197, 641
+  size: 442, 426
+  orig: 442, 426
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1464, 1121
+  size: 470, 160
+  orig: 470, 160
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 496, 1121
+  size: 114, 250
+  orig: 114, 250
+  offset: 0, 0
+  index: -1
+crown
+  rotate: false
+  xy: 473, 1391
+  size: 150, 94
+  orig: 150, 94
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1, 1391
+  size: 470, 130
+  orig: 470, 130
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 992, 1121
+  size: 470, 168
+  orig: 470, 168
+  offset: 0, 0
+  index: -1

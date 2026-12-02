@@ -1,0 +1,96 @@
+imp_ember_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 716, 632
+  orig: 716, 632
+  offset: 0, 0
+  index: -1
+leg_l
+  rotate: false
+  xy: 1153, 1
+  size: 98, 220
+  orig: 98, 220
+  offset: 0, 0
+  index: -1
+leg_r
+  rotate: false
+  xy: 1253, 1
+  size: 98, 220
+  orig: 98, 220
+  offset: 0, 0
+  index: -1
+arm_l
+  rotate: false
+  xy: 1554, 1
+  size: 118, 194
+  orig: 118, 194
+  offset: 0, 0
+  index: -1
+hand_l
+  rotate: false
+  xy: 193, 635
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 1353, 1
+  size: 199, 196
+  orig: 199, 196
+  offset: 0, 0
+  index: -1
+head_back
+  rotate: false
+  xy: 873, 1
+  size: 278, 342
+  orig: 278, 342
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 291, 635
+  size: 190, 84
+  orig: 190, 84
+  offset: 0, 0
+  index: -1
+arm_r
+  rotate: false
+  xy: 1674, 1
+  size: 124, 194
+  orig: 124, 194
+  offset: 0, 0
+  index: -1
+hand_r
+  rotate: false
+  xy: 1800, 1
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: -1
+torch
+  rotate: false
+  xy: 719, 1
+  size: 152, 391
+  orig: 152, 391
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 483, 635
+  size: 190, 66
+  orig: 190, 66
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1, 635
+  size: 190, 98
+  orig: 190, 98
+  offset: 0, 0
+  index: -1

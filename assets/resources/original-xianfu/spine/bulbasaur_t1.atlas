@@ -1,0 +1,61 @@
+bulbasaur_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+foot_l
+  rotate: false
+  xy: 1393, 789
+  size: 126, 118
+  orig: 126, 118
+  offset: 0, 0
+  index: -1
+foot_r
+  rotate: false
+  xy: 1521, 789
+  size: 126, 118
+  orig: 126, 118
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 897, 1
+  size: 658, 606
+  orig: 658, 606
+  offset: 0, 0
+  index: -1
+sprout
+  rotate: false
+  xy: 1557, 1
+  size: 220, 257
+  orig: 220, 257
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 465, 789
+  size: 462, 184
+  orig: 462, 184
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 929, 789
+  size: 462, 138
+  orig: 462, 138
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1, 789
+  size: 462, 222
+  orig: 462, 222
+  offset: 0, 0
+  index: -1

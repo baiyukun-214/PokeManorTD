@@ -1,0 +1,96 @@
+spine_mine.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+base_lv1
+  rotate: false
+  xy: 1039, 867
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: 0
+body_lv1
+  rotate: false
+  xy: 691, 637
+  size: 378, 208
+  orig: 378, 208
+  offset: 0, 0
+  index: 0
+deco_lv1
+  rotate: false
+  xy: 1679, 867
+  size: 110, 80
+  orig: 110, 80
+  offset: 0, 0
+  index: 0
+fx
+  rotate: false
+  xy: 1, 1
+  size: 610, 634
+  orig: 610, 634
+  offset: 0, 0
+  index: 0
+base_lv2
+  rotate: false
+  xy: 927, 867
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: 0
+back_lv2
+  rotate: false
+  xy: 1, 867
+  size: 560, 142
+  orig: 560, 142
+  offset: 0, 0
+  index: 0
+body_lv2
+  rotate: false
+  xy: 1133, 1
+  size: 458, 250
+  orig: 458, 250
+  offset: 0, 0
+  index: 0
+deco_lv2
+  rotate: false
+  xy: 563, 867
+  size: 238, 128
+  orig: 238, 128
+  offset: 0, 0
+  index: 0
+base_lv3
+  rotate: false
+  xy: 803, 867
+  size: 122, 122
+  orig: 122, 122
+  offset: 0, 0
+  index: 0
+glow_lv3
+  rotate: false
+  xy: 1071, 637
+  size: 538, 162
+  orig: 538, 162
+  offset: 0, 0
+  index: 0
+back_lv3
+  rotate: false
+  xy: 1, 637
+  size: 688, 228
+  orig: 688, 228
+  offset: 0, 0
+  index: 0
+body_lv3
+  rotate: false
+  xy: 613, 1
+  size: 518, 292
+  orig: 518, 292
+  offset: 0, 0
+  index: 0
+deco_lv3
+  rotate: false
+  xy: 1139, 867
+  size: 538, 98
+  orig: 538, 98
+  offset: 0, 0
+  index: 0

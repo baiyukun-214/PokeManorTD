@@ -1,0 +1,96 @@
+bulbasaur_t2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1289, 1
+  size: 336, 334
+  orig: 336, 334
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 143, 789
+  size: 82, 208
+  orig: 82, 208
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 227, 789
+  size: 82, 208
+  orig: 82, 208
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1627, 1
+  size: 390, 310
+  orig: 390, 310
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 443, 789
+  size: 82, 186
+  orig: 82, 186
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 527, 789
+  size: 82, 186
+  orig: 82, 186
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 311, 789
+  size: 130, 192
+  orig: 130, 192
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 897, 1
+  size: 390, 378
+  orig: 390, 378
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 863, 789
+  size: 250, 128
+  orig: 250, 128
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 1, 789
+  size: 140, 216
+  orig: 140, 216
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1115, 789
+  size: 250, 102
+  orig: 250, 102
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 611, 789
+  size: 250, 150
+  orig: 250, 150
+  offset: 0, 0
+  index: -1

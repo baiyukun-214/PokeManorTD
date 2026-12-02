@@ -1,0 +1,152 @@
+spine_workshop.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+base_lv1
+  rotate: false
+  xy: 1611, 959
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: 0
+back_lv1
+  rotate: false
+  xy: 1, 1111
+  size: 540, 60
+  orig: 540, 60
+  offset: 0, 0
+  index: 0
+body_lv1
+  rotate: false
+  xy: 1629, 1
+  size: 298, 298
+  orig: 298, 298
+  offset: 0, 0
+  index: 0
+glow_lv1
+  rotate: false
+  xy: 611, 959
+  size: 166, 126
+  orig: 166, 126
+  offset: 0, 0
+  index: 0
+smoke_lv1
+  rotate: false
+  xy: 1075, 959
+  size: 54, 106
+  orig: 54, 106
+  offset: 0, 0
+  index: 0
+deco_lv1
+  rotate: false
+  xy: 1131, 959
+  size: 478, 104
+  orig: 478, 104
+  offset: 0, 0
+  index: 0
+fx
+  rotate: false
+  xy: 547, 1
+  size: 610, 634
+  orig: 610, 634
+  offset: 0, 0
+  index: 0
+base_lv2
+  rotate: false
+  xy: 963, 959
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: 0
+back_lv2
+  rotate: false
+  xy: 543, 1111
+  size: 630, 36
+  orig: 630, 36
+  offset: 0, 0
+  index: 0
+body_lv2
+  rotate: false
+  xy: 1159, 1
+  size: 468, 388
+  orig: 468, 388
+  offset: 0, 0
+  index: 0
+wheel_lv2
+  rotate: false
+  xy: 721, 691
+  size: 194, 194
+  orig: 194, 194
+  offset: 0, 0
+  index: 0
+smoke_lv2
+  rotate: false
+  xy: 903, 959
+  size: 58, 116
+  orig: 58, 116
+  offset: 0, 0
+  index: 0
+glow_lv2
+  rotate: false
+  xy: 1767, 959
+  size: 258, 78
+  orig: 258, 78
+  offset: 0, 0
+  index: 0
+deco_lv2
+  rotate: false
+  xy: 1711, 959
+  size: 54, 90
+  orig: 54, 90
+  offset: 0, 0
+  index: 0
+base_lv3
+  rotate: false
+  xy: 779, 959
+  size: 122, 122
+  orig: 122, 122
+  offset: 0, 0
+  index: 0
+back_lv3
+  rotate: false
+  xy: 917, 691
+  size: 714, 160
+  orig: 714, 160
+  offset: 0, 0
+  index: 0
+glow_lv3
+  rotate: false
+  xy: 1, 959
+  size: 538, 150
+  orig: 538, 150
+  offset: 0, 0
+  index: 0
+body_lv3
+  rotate: false
+  xy: 1, 1
+  size: 544, 688
+  orig: 544, 688
+  offset: 0, 0
+  index: 0
+wheel_lv3
+  rotate: false
+  xy: 501, 691
+  size: 218, 218
+  orig: 218, 218
+  offset: 0, 0
+  index: 0
+smoke_lv3
+  rotate: false
+  xy: 541, 959
+  size: 68, 138
+  orig: 68, 138
+  offset: 0, 0
+  index: 0
+deco_lv3
+  rotate: false
+  xy: 1, 691
+  size: 498, 266
+  orig: 498, 266
+  offset: 0, 0
+  index: 0

@@ -1,0 +1,68 @@
+magnemite_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 692, 606
+  orig: 692, 606
+  offset: 0, 0
+  index: -1
+ring_back
+  rotate: false
+  xy: 1, 609
+  size: 934, 352
+  orig: 934, 352
+  offset: 0, 0
+  index: -1
+magnet_l
+  rotate: false
+  xy: 1, 963
+  size: 332, 268
+  orig: 332, 268
+  offset: 0, 0
+  index: -1
+magnet_r
+  rotate: false
+  xy: 335, 963
+  size: 332, 268
+  orig: 332, 268
+  offset: 0, 0
+  index: -1
+core
+  rotate: false
+  xy: 695, 1
+  size: 606, 606
+  orig: 606, 606
+  offset: 0, 0
+  index: -1
+ring_front
+  rotate: false
+  xy: 937, 609
+  size: 934, 352
+  orig: 934, 352
+  offset: 0, 0
+  index: -1
+sparks_0
+  rotate: false
+  xy: 669, 963
+  size: 94, 226
+  orig: 94, 226
+  offset: 0, 0
+  index: -1
+sparks_1
+  rotate: false
+  xy: 868, 963
+  size: 148, 134
+  orig: 148, 134
+  offset: 0, 0
+  index: -1
+sparks_2
+  rotate: false
+  xy: 765, 963
+  size: 101, 158
+  orig: 101, 158
+  offset: 0, 0
+  index: -1

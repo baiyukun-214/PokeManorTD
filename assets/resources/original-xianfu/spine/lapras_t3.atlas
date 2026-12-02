@@ -1,0 +1,124 @@
+lapras_t3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 574, 504
+  orig: 574, 504
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 577, 1
+  size: 388, 390
+  orig: 388, 390
+  offset: 0, 0
+  index: -1
+wing_far
+  rotate: false
+  xy: 1459, 1
+  size: 442, 348
+  orig: 442, 348
+  offset: 0, 0
+  index: -1
+wing_near
+  rotate: false
+  xy: 967, 1
+  size: 490, 386
+  orig: 490, 386
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 789, 507
+  size: 86, 220
+  orig: 86, 220
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 877, 507
+  size: 86, 220
+  orig: 86, 220
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 357, 507
+  size: 430, 326
+  orig: 430, 326
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 1359, 507
+  size: 86, 196
+  orig: 86, 196
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 1447, 507
+  size: 86, 196
+  orig: 86, 196
+  offset: 0, 0
+  index: -1
+ruff
+  rotate: false
+  xy: 965, 507
+  size: 392, 216
+  orig: 392, 216
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 1631, 507
+  size: 124, 164
+  orig: 124, 164
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1, 507
+  size: 354, 340
+  orig: 354, 340
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 375, 849
+  size: 372, 130
+  orig: 372, 130
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 1535, 507
+  size: 94, 196
+  orig: 94, 196
+  offset: 0, 0
+  index: -1
+crown
+  rotate: false
+  xy: 1123, 849
+  size: 122, 78
+  orig: 122, 78
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 749, 849
+  size: 372, 106
+  orig: 372, 106
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1, 849
+  size: 372, 138
+  orig: 372, 138
+  offset: 0, 0
+  index: -1

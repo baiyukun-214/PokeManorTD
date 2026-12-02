@@ -1,0 +1,18 @@
+{
+  "name": "poke-manor-td",
+  "version": "0.1.0",
+  "description": "Cocos Creator 3.8.x compatible core architecture for PokeManorTD (2.5D Manor Management + Bag-Grid Tower Defense)",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.node.json --noEmit",
+    "build": "tsc -p tsconfig.node.json && node tools/fix-dist-esm.mjs",
+    "test": "tsc -p tsconfig.node.json && node tools/fix-dist-esm.mjs && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "uuid": "713a66fd-63b6-4b40-8d8a-27bc03c60376"
+}

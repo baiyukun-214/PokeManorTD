@@ -1,0 +1,96 @@
+oddish_t2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 136, 1
+  size: 678, 596
+  orig: 678, 596
+  offset: 0, 0
+  index: -1
+leg_l
+  rotate: false
+  xy: 1196, 1
+  size: 102, 262
+  orig: 102, 262
+  offset: 0, 0
+  index: -1
+leg_r
+  rotate: false
+  xy: 1300, 1
+  size: 102, 262
+  orig: 102, 262
+  offset: 0, 0
+  index: -1
+arm_l
+  rotate: false
+  xy: 1632, 1
+  size: 126, 216
+  orig: 126, 216
+  offset: 0, 0
+  index: -1
+hand_l
+  rotate: false
+  xy: 225, 693
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 1404, 1
+  size: 226, 226
+  orig: 226, 226
+  offset: 0, 0
+  index: -1
+head_back
+  rotate: false
+  xy: 816, 1
+  size: 378, 352
+  orig: 378, 352
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 427, 693
+  size: 222, 92
+  orig: 222, 92
+  offset: 0, 0
+  index: -1
+arm_r
+  rotate: false
+  xy: 1760, 1
+  size: 134, 216
+  orig: 134, 216
+  offset: 0, 0
+  index: -1
+hand_r
+  rotate: false
+  xy: 325, 693
+  size: 100, 98
+  orig: 100, 98
+  offset: 0, 0
+  index: -1
+staff
+  rotate: false
+  xy: 1, 1
+  size: 133, 690
+  orig: 133, 690
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 651, 693
+  size: 222, 72
+  orig: 222, 72
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1, 693
+  size: 222, 110
+  orig: 222, 110
+  offset: 0, 0
+  index: -1

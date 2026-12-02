@@ -1,0 +1,82 @@
+squirtle_t3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 924, 812
+  orig: 924, 812
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1475, 1
+  size: 237, 230
+  orig: 237, 230
+  offset: 0, 0
+  index: -1
+flipper_far
+  rotate: false
+  xy: 1, 815
+  size: 156, 194
+  orig: 156, 194
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 927, 1
+  size: 546, 410
+  orig: 546, 410
+  offset: 0, 0
+  index: -1
+shell
+  rotate: false
+  xy: 159, 815
+  size: 364, 194
+  orig: 364, 194
+  offset: 0, 0
+  index: -1
+flipper_near
+  rotate: false
+  xy: 1714, 1
+  size: 186, 222
+  orig: 186, 222
+  offset: 0, 0
+  index: -1
+horn
+  rotate: false
+  xy: 1467, 815
+  size: 92, 154
+  orig: 92, 154
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 525, 815
+  size: 312, 194
+  orig: 312, 194
+  offset: 0, 0
+  index: -1
+crown
+  rotate: false
+  xy: 1561, 815
+  size: 146, 92
+  orig: 146, 92
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1153, 815
+  size: 312, 168
+  orig: 312, 168
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 839, 815
+  size: 312, 194
+  orig: 312, 194
+  offset: 0, 0
+  index: -1

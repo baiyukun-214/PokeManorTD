@@ -1,0 +1,89 @@
+magnemite_t2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 920, 810
+  orig: 920, 810
+  offset: 0, 0
+  index: -1
+ring_back
+  rotate: false
+  xy: 1, 813
+  size: 742, 284
+  orig: 742, 284
+  offset: 0, 0
+  index: -1
+magnet_l
+  rotate: false
+  xy: 1489, 813
+  size: 270, 218
+  orig: 270, 218
+  offset: 0, 0
+  index: -1
+magnet_r
+  rotate: false
+  xy: 1761, 813
+  size: 270, 218
+  orig: 270, 218
+  offset: 0, 0
+  index: -1
+core
+  rotate: false
+  xy: 923, 1
+  size: 486, 486
+  orig: 486, 486
+  offset: 0, 0
+  index: -1
+ring_front
+  rotate: false
+  xy: 745, 813
+  size: 742, 284
+  orig: 742, 284
+  offset: 0, 0
+  index: -1
+sparks_0
+  rotate: false
+  xy: 1, 1099
+  size: 76, 182
+  orig: 76, 182
+  offset: 0, 0
+  index: -1
+sparks_1
+  rotate: false
+  xy: 515, 1099
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+sparks_2
+  rotate: false
+  xy: 79, 1099
+  size: 80, 128
+  orig: 80, 128
+  offset: 0, 0
+  index: -1
+orb_0
+  rotate: false
+  xy: 161, 1099
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+orb_1
+  rotate: false
+  xy: 279, 1099
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+orb_2
+  rotate: false
+  xy: 397, 1099
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1

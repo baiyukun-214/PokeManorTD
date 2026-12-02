@@ -1,0 +1,96 @@
+spine_farm.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+base_lv1
+  rotate: false
+  xy: 113, 845
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: 0
+body_lv1
+  rotate: false
+  xy: 1363, 637
+  size: 494, 138
+  orig: 494, 138
+  offset: 0, 0
+  index: 0
+back_lv1
+  rotate: false
+  xy: 1, 637
+  size: 218, 206
+  orig: 218, 206
+  offset: 0, 0
+  index: 0
+deco_lv1
+  rotate: false
+  xy: 213, 845
+  size: 586, 96
+  orig: 586, 96
+  offset: 0, 0
+  index: 0
+fx
+  rotate: false
+  xy: 1, 1
+  size: 610, 634
+  orig: 610, 634
+  offset: 0, 0
+  index: 0
+base_lv2
+  rotate: false
+  xy: 1, 845
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: 0
+back_lv2
+  rotate: false
+  xy: 221, 637
+  size: 636, 196
+  orig: 636, 196
+  offset: 0, 0
+  index: 0
+body_lv2
+  rotate: false
+  xy: 1579, 1
+  size: 442, 258
+  orig: 442, 258
+  offset: 0, 0
+  index: 0
+base_lv3
+  rotate: false
+  xy: 1859, 637
+  size: 122, 122
+  orig: 122, 122
+  offset: 0, 0
+  index: 0
+glow_lv3
+  rotate: false
+  xy: 859, 637
+  size: 502, 142
+  orig: 502, 142
+  offset: 0, 0
+  index: 0
+back_lv3
+  rotate: false
+  xy: 613, 1
+  size: 428, 352
+  orig: 428, 352
+  offset: 0, 0
+  index: 0
+body_lv3
+  rotate: false
+  xy: 1043, 1
+  size: 534, 306
+  orig: 534, 306
+  offset: 0, 0
+  index: 0
+deco_lv3
+  rotate: false
+  xy: 801, 845
+  size: 654, 90
+  orig: 654, 90
+  offset: 0, 0
+  index: 0

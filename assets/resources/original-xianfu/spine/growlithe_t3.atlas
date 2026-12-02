@@ -1,0 +1,117 @@
+growlithe_t3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 588, 518
+  orig: 588, 518
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 591, 1
+  size: 304, 382
+  orig: 304, 382
+  offset: 0, 0
+  index: -1
+wing_far
+  rotate: false
+  xy: 415, 521
+  size: 372, 253
+  orig: 372, 253
+  offset: 0, 0
+  index: -1
+wing_near
+  rotate: false
+  xy: 1, 521
+  size: 412, 276
+  orig: 412, 276
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 789, 521
+  size: 94, 226
+  orig: 94, 226
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 885, 521
+  size: 94, 226
+  orig: 94, 226
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1261, 1
+  size: 442, 342
+  orig: 442, 342
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 1385, 521
+  size: 94, 200
+  orig: 94, 200
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 1481, 521
+  size: 94, 200
+  orig: 94, 200
+  offset: 0, 0
+  index: -1
+ruff
+  rotate: false
+  xy: 981, 521
+  size: 402, 222
+  orig: 402, 222
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 1665, 521
+  size: 114, 148
+  orig: 114, 148
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 897, 1
+  size: 362, 348
+  orig: 362, 348
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1, 799
+  size: 232, 118
+  orig: 232, 118
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 1577, 521
+  size: 86, 177
+  orig: 86, 177
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 235, 799
+  size: 232, 94
+  orig: 232, 94
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1781, 521
+  size: 232, 138
+  orig: 232, 138
+  offset: 0, 0
+  index: -1

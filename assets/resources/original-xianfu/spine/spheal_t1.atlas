@@ -1,0 +1,54 @@
+spheal_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+foot_l
+  rotate: false
+  xy: 1, 1085
+  size: 166, 152
+  orig: 166, 152
+  offset: 0, 0
+  index: -1
+foot_r
+  rotate: false
+  xy: 169, 1085
+  size: 166, 152
+  orig: 166, 152
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 897, 1
+  size: 902, 778
+  orig: 902, 778
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 641, 789
+  size: 638, 240
+  orig: 638, 240
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1281, 789
+  size: 638, 180
+  orig: 638, 180
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1, 789
+  size: 638, 294
+  orig: 638, 294
+  offset: 0, 0
+  index: -1

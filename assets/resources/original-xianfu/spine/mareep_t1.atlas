@@ -1,0 +1,103 @@
+mareep_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 539, 789
+  size: 214, 230
+  orig: 214, 230
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 755, 789
+  size: 90, 214
+  orig: 90, 214
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 847, 789
+  size: 90, 214
+  orig: 90, 214
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1379, 1
+  size: 422, 382
+  orig: 422, 382
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 939, 789
+  size: 90, 186
+  orig: 90, 186
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 1031, 789
+  size: 90, 186
+  orig: 90, 186
+  offset: 0, 0
+  index: -1
+ruff
+  rotate: false
+  xy: 1, 789
+  size: 536, 292
+  orig: 536, 292
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 435, 1083
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 897, 1
+  size: 480, 462
+  orig: 480, 462
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1435, 789
+  size: 310, 156
+  orig: 310, 156
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 313, 1083
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1, 1083
+  size: 310, 124
+  orig: 310, 124
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1123, 789
+  size: 310, 184
+  orig: 310, 184
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,124 @@
+spine_dojo.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+base_lv1
+  rotate: false
+  xy: 1317, 825
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: 0
+body_lv1
+  rotate: false
+  xy: 577, 825
+  size: 502, 128
+  orig: 502, 128
+  offset: 0, 0
+  index: 0
+deco_lv1
+  rotate: false
+  xy: 981, 637
+  size: 324, 166
+  orig: 324, 166
+  offset: 0, 0
+  index: 0
+fx
+  rotate: false
+  xy: 1, 1
+  size: 610, 634
+  orig: 610, 634
+  offset: 0, 0
+  index: 0
+base_lv2
+  rotate: false
+  xy: 1205, 825
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: 0
+body_lv2
+  rotate: false
+  xy: 1, 825
+  size: 574, 138
+  orig: 574, 138
+  offset: 0, 0
+  index: 0
+banner_lv2
+  rotate: false
+  xy: 393, 637
+  size: 84, 182
+  orig: 84, 182
+  offset: 0, 0
+  index: 0
+banner2_lv2
+  rotate: false
+  xy: 479, 637
+  size: 84, 182
+  orig: 84, 182
+  offset: 0, 0
+  index: 0
+deco_lv2
+  rotate: false
+  xy: 1, 637
+  size: 390, 186
+  orig: 390, 186
+  offset: 0, 0
+  index: 0
+base_lv3
+  rotate: false
+  xy: 1081, 825
+  size: 122, 122
+  orig: 122, 122
+  offset: 0, 0
+  index: 0
+back_lv3
+  rotate: false
+  xy: 1433, 1
+  size: 138, 196
+  orig: 138, 196
+  offset: 0, 0
+  index: 0
+glow_lv3
+  rotate: false
+  xy: 1307, 637
+  size: 538, 150
+  orig: 538, 150
+  offset: 0, 0
+  index: 0
+body_lv3
+  rotate: false
+  xy: 613, 1
+  size: 626, 578
+  orig: 626, 578
+  offset: 0, 0
+  index: 0
+banner_lv3
+  rotate: false
+  xy: 1241, 1
+  size: 94, 206
+  orig: 94, 206
+  offset: 0, 0
+  index: 0
+banner2_lv3
+  rotate: false
+  xy: 1337, 1
+  size: 94, 206
+  orig: 94, 206
+  offset: 0, 0
+  index: 0
+ring_lv3
+  rotate: false
+  xy: 565, 637
+  size: 414, 170
+  orig: 414, 170
+  offset: 0, 0
+  index: 0
+deco_lv3
+  rotate: false
+  xy: 1573, 1
+  size: 434, 190
+  orig: 434, 190
+  offset: 0, 0
+  index: 0

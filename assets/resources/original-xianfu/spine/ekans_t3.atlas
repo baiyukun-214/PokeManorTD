@@ -1,0 +1,89 @@
+ekans_t3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 924, 812
+  orig: 924, 812
+  offset: 0, 0
+  index: -1
+tail_tip
+  rotate: false
+  xy: 373, 815
+  size: 128, 124
+  orig: 128, 124
+  offset: 0, 0
+  index: -1
+coil1
+  rotate: false
+  xy: 1, 815
+  size: 370, 126
+  orig: 370, 126
+  offset: 0, 0
+  index: -1
+coil2
+  rotate: false
+  xy: 581, 815
+  size: 282, 114
+  orig: 282, 114
+  offset: 0, 0
+  index: -1
+neck
+  rotate: false
+  xy: 927, 1
+  size: 184, 428
+  orig: 184, 428
+  offset: 0, 0
+  index: -1
+horn_l
+  rotate: false
+  xy: 503, 815
+  size: 76, 122
+  orig: 76, 122
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1113, 1
+  size: 260, 208
+  orig: 260, 208
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1693, 1
+  size: 232, 132
+  orig: 232, 132
+  offset: 0, 0
+  index: -1
+horn_r
+  rotate: false
+  xy: 1375, 1
+  size: 82, 134
+  orig: 82, 134
+  offset: 0, 0
+  index: -1
+crown
+  rotate: false
+  xy: 1105, 815
+  size: 100, 66
+  orig: 100, 66
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 865, 815
+  size: 238, 110
+  orig: 238, 110
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1459, 1
+  size: 232, 134
+  orig: 232, 134
+  offset: 0, 0
+  index: -1

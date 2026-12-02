@@ -1,0 +1,117 @@
+spheal_t3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 1, 1
+  size: 584, 514
+  orig: 584, 514
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1, 517
+  size: 276, 270
+  orig: 276, 270
+  offset: 0, 0
+  index: -1
+wing_far
+  rotate: false
+  xy: 279, 517
+  size: 370, 250
+  orig: 370, 250
+  offset: 0, 0
+  index: -1
+wing_near
+  rotate: false
+  xy: 1389, 1
+  size: 410, 274
+  orig: 410, 274
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 651, 517
+  size: 90, 224
+  orig: 90, 224
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 743, 517
+  size: 90, 224
+  orig: 90, 224
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 949, 1
+  size: 438, 330
+  orig: 438, 330
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 1238, 517
+  size: 90, 198
+  orig: 90, 198
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 1330, 517
+  size: 90, 198
+  orig: 90, 198
+  offset: 0, 0
+  index: -1
+ruff
+  rotate: false
+  xy: 835, 517
+  size: 401, 218
+  orig: 401, 218
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 1512, 517
+  size: 116, 154
+  orig: 116, 154
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 587, 1
+  size: 360, 346
+  orig: 360, 346
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1, 789
+  size: 230, 118
+  orig: 230, 118
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 1422, 517
+  size: 88, 184
+  orig: 88, 184
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 233, 789
+  size: 230, 94
+  orig: 230, 94
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1630, 517
+  size: 230, 138
+  orig: 230, 138
+  offset: 0, 0
+  index: -1

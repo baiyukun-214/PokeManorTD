@@ -1,0 +1,103 @@
+spheal_t2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 895, 786
+  orig: 895, 786
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1, 789
+  size: 326, 326
+  orig: 326, 326
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 827, 789
+  size: 98, 248
+  orig: 98, 248
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 927, 789
+  size: 98, 248
+  orig: 98, 248
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1344, 1
+  size: 470, 378
+  orig: 470, 378
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 1027, 789
+  size: 98, 220
+  orig: 98, 220
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 1127, 789
+  size: 98, 220
+  orig: 98, 220
+  offset: 0, 0
+  index: -1
+ruff
+  rotate: false
+  xy: 329, 789
+  size: 496, 270
+  orig: 496, 270
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 289, 1117
+  size: 114, 112
+  orig: 114, 112
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 898, 1
+  size: 444, 426
+  orig: 444, 426
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1515, 789
+  size: 286, 146
+  orig: 286, 146
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 1803, 789
+  size: 124, 122
+  orig: 124, 122
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1, 1117
+  size: 286, 116
+  orig: 286, 116
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 1227, 789
+  size: 286, 170
+  orig: 286, 170
+  offset: 0, 0
+  index: -1

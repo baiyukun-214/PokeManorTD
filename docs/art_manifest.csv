@@ -1,0 +1,340 @@
+phase,type,key,skin,id,entity,display,design_w,design_h,export_w,export_h,shape,frames,variants,animations,spine_skins,note
+1,png,original-xianfu/units/charmander_t1,original-xianfu,charmander,unit-icon,火星獭,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；火
+1,spine,original-xianfu/spine/charmander_t1,original-xianfu,charmander,unit-spine,火星獭,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 火
+1,png,original-xianfu/units/charmander_t2,original-xianfu,charmander,unit-icon,熔尾豺,72,158,144,316,1x2,,1,,,背包/商店静态图标，画布比例须匹配占格 1x2；火
+1,spine,original-xianfu/spine/charmander_t2,original-xianfu,charmander,unit-spine,熔尾豺,,,,,1x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 火
+1,png,original-xianfu/units/charmander_t3,original-xianfu,charmander,unit-icon,炽焰麒麟,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；火
+1,spine,original-xianfu/spine/charmander_t3,original-xianfu,charmander,unit-spine,炽焰麒麟,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 火
+2,png,original-xianfu/units/vulpix_t1,original-xianfu,vulpix,unit-icon,赤焰狐,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；火
+2,spine,original-xianfu/spine/vulpix_t1,original-xianfu,vulpix,unit-spine,赤焰狐,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 火
+2,png,original-xianfu/units/vulpix_t2,original-xianfu,vulpix,unit-icon,灵尾火狐,72,158,144,316,1x2,,1,,,背包/商店静态图标，画布比例须匹配占格 1x2；火
+2,spine,original-xianfu/spine/vulpix_t2,original-xianfu,vulpix,unit-spine,灵尾火狐,,,,,1x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 火
+2,png,original-xianfu/units/vulpix_t3,original-xianfu,vulpix,unit-icon,九阳天狐,158,72,316,144,2x1,,1,,,背包/商店静态图标，画布比例须匹配占格 2x1；火
+2,spine,original-xianfu/spine/vulpix_t3,original-xianfu,vulpix,unit-spine,九阳天狐,,,,,2x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 火
+2,png,original-xianfu/units/growlithe_t1,original-xianfu,growlithe,unit-icon,炎爪犬,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；火
+2,spine,original-xianfu/spine/growlithe_t1,original-xianfu,growlithe,unit-spine,炎爪犬,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 火
+2,png,original-xianfu/units/growlithe_t2,original-xianfu,growlithe,unit-icon,赤鬃狮,158,72,316,144,2x1,,1,,,背包/商店静态图标，画布比例须匹配占格 2x1；火
+2,spine,original-xianfu/spine/growlithe_t2,original-xianfu,growlithe,unit-spine,赤鬃狮,,,,,2x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 火
+2,png,original-xianfu/units/growlithe_t3,original-xianfu,growlithe,unit-icon,焚天猊,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；火
+2,spine,original-xianfu/spine/growlithe_t3,original-xianfu,growlithe,unit-spine,焚天猊,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 火
+1,png,original-xianfu/units/pikachu_t1,original-xianfu,pikachu,unit-icon,静电鼠,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；电
+1,spine,original-xianfu/spine/pikachu_t1,original-xianfu,pikachu,unit-spine,静电鼠,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 电
+1,png,original-xianfu/units/pikachu_t2,original-xianfu,pikachu,unit-icon,鸣雷兽,72,158,144,316,1x2,,1,,,背包/商店静态图标，画布比例须匹配占格 1x2；电
+1,spine,original-xianfu/spine/pikachu_t2,original-xianfu,pikachu,unit-spine,鸣雷兽,,,,,1x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 电
+1,png,original-xianfu/units/pikachu_t3,original-xianfu,pikachu,unit-icon,苍穹雷鹰,158,72,316,144,2x1,,1,,,背包/商店静态图标，画布比例须匹配占格 2x1；电
+1,spine,original-xianfu/spine/pikachu_t3,original-xianfu,pikachu,unit-spine,苍穹雷鹰,,,,,2x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 电
+2,png,original-xianfu/units/magnemite_t1,original-xianfu,magnemite,unit-icon,浮磁灵,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；电/钢
+2,spine,original-xianfu/spine/magnemite_t1,original-xianfu,magnemite,unit-spine,浮磁灵,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 电
+2,png,original-xianfu/units/magnemite_t2,original-xianfu,magnemite,unit-icon,三相磁核,158,72,316,144,2x1,,1,,,背包/商店静态图标，画布比例须匹配占格 2x1；电/钢
+2,spine,original-xianfu/spine/magnemite_t2,original-xianfu,magnemite,unit-spine,三相磁核,,,,,2x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 电
+2,png,original-xianfu/units/magnemite_t3,original-xianfu,magnemite,unit-icon,天枢雷仪,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；电/钢
+2,spine,original-xianfu/spine/magnemite_t3,original-xianfu,magnemite,unit-spine,天枢雷仪,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 电
+2,png,original-xianfu/units/mareep_t1,original-xianfu,mareep,unit-icon,云絮羊,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；电
+2,spine,original-xianfu/spine/mareep_t1,original-xianfu,mareep,unit-spine,云絮羊,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 电
+2,png,original-xianfu/units/mareep_t2,original-xianfu,mareep,unit-icon,雷角羚,72,158,144,316,1x2,,1,,,背包/商店静态图标，画布比例须匹配占格 1x2；电
+2,spine,original-xianfu/spine/mareep_t2,original-xianfu,mareep,unit-spine,雷角羚,,,,,1x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 电
+2,png,original-xianfu/units/mareep_t3,original-xianfu,mareep,unit-icon,九霄电龙,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；电
+2,spine,original-xianfu/spine/mareep_t3,original-xianfu,mareep,unit-spine,九霄电龙,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 电
+1,png,original-xianfu/units/bulbasaur_t1,original-xianfu,bulbasaur,unit-icon,芽芽团,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；草/毒
+1,spine,original-xianfu/spine/bulbasaur_t1,original-xianfu,bulbasaur,unit-spine,芽芽团,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 草
+1,png,original-xianfu/units/bulbasaur_t2,original-xianfu,bulbasaur,unit-icon,藤蔓狐,72,158,144,316,1x2,,1,,,背包/商店静态图标，画布比例须匹配占格 1x2；草/毒
+1,spine,original-xianfu/spine/bulbasaur_t2,original-xianfu,bulbasaur,unit-spine,藤蔓狐,,,,,1x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 草
+1,png,original-xianfu/units/bulbasaur_t3,original-xianfu,bulbasaur,unit-icon,苍翠树灵,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；草/毒
+1,spine,original-xianfu/spine/bulbasaur_t3,original-xianfu,bulbasaur,unit-spine,苍翠树灵,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 草
+2,png,original-xianfu/units/ekans_t1,original-xianfu,ekans,unit-icon,青竹灵,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；毒
+2,spine,original-xianfu/spine/ekans_t1,original-xianfu,ekans,unit-spine,青竹灵,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 毒
+2,png,original-xianfu/units/ekans_t2,original-xianfu,ekans,unit-icon,蚀毒蟒,72,158,144,316,1x2,,1,,,背包/商店静态图标，画布比例须匹配占格 1x2；毒
+2,spine,original-xianfu/spine/ekans_t2,original-xianfu,ekans,unit-spine,蚀毒蟒,,,,,1x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 毒
+2,png,original-xianfu/units/ekans_t3,original-xianfu,ekans,unit-icon,玄冥碧蛇,158,72,316,144,2x1,,1,,,背包/商店静态图标，画布比例须匹配占格 2x1；毒
+2,spine,original-xianfu/spine/ekans_t3,original-xianfu,ekans,unit-spine,玄冥碧蛇,,,,,2x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 毒
+2,png,original-xianfu/units/oddish_t1,original-xianfu,oddish,unit-icon,露珠芽,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；草/毒
+2,spine,original-xianfu/spine/oddish_t1,original-xianfu,oddish,unit-spine,露珠芽,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 草
+2,png,original-xianfu/units/oddish_t2,original-xianfu,oddish,unit-icon,幽香花灵,72,158,144,316,1x2,,1,,,背包/商店静态图标，画布比例须匹配占格 1x2；草/毒
+2,spine,original-xianfu/spine/oddish_t2,original-xianfu,oddish,unit-spine,幽香花灵,,,,,1x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 草
+2,png,original-xianfu/units/oddish_t3,original-xianfu,oddish,unit-icon,百草花仙,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；草/毒
+2,spine,original-xianfu/spine/oddish_t3,original-xianfu,oddish,unit-spine,百草花仙,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 草
+1,png,original-xianfu/units/squirtle_t1,original-xianfu,squirtle,unit-icon,泡泡贝,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；水
+1,spine,original-xianfu/spine/squirtle_t1,original-xianfu,squirtle,unit-spine,泡泡贝,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 水
+1,png,original-xianfu/units/squirtle_t2,original-xianfu,squirtle,unit-icon,潮汐鼬,72,158,144,316,1x2,,1,,,背包/商店静态图标，画布比例须匹配占格 1x2；水
+1,spine,original-xianfu/spine/squirtle_t2,original-xianfu,squirtle,unit-spine,潮汐鼬,,,,,1x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 水
+1,png,original-xianfu/units/squirtle_t3,original-xianfu,squirtle,unit-icon,沧澜龟尊,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；水
+1,spine,original-xianfu/spine/squirtle_t3,original-xianfu,squirtle,unit-spine,沧澜龟尊,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 水
+2,png,original-xianfu/units/lapras_t1,original-xianfu,lapras,unit-icon,玄水鲸,158,72,316,144,2x1,,1,,,背包/商店静态图标，画布比例须匹配占格 2x1；水/冰
+2,spine,original-xianfu/spine/lapras_t1,original-xianfu,lapras,unit-spine,玄水鲸,,,,,2x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 水
+2,png,original-xianfu/units/lapras_t2,original-xianfu,lapras,unit-icon,冰澜龙龟,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；水/冰
+2,spine,original-xianfu/spine/lapras_t2,original-xianfu,lapras,unit-spine,冰澜龙龟,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 水
+2,png,original-xianfu/units/lapras_t3,original-xianfu,lapras,unit-icon,沧溟乘龙,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；水/冰
+2,spine,original-xianfu/spine/lapras_t3,original-xianfu,lapras,unit-spine,沧溟乘龙,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 水
+2,png,original-xianfu/units/spheal_t1,original-xianfu,spheal,unit-icon,霜球豹,72,72,144,144,1x1,,1,,,背包/商店静态图标，画布比例须匹配占格 1x1；冰/水
+2,spine,original-xianfu/spine/spheal_t1,original-xianfu,spheal,unit-spine,霜球豹,,,,,1x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 冰
+2,png,original-xianfu/units/spheal_t2,original-xianfu,spheal,unit-icon,寒牙狮,158,72,316,144,2x1,,1,,,背包/商店静态图标，画布比例须匹配占格 2x1；冰/水
+2,spine,original-xianfu/spine/spheal_t2,original-xianfu,spheal,unit-spine,寒牙狮,,,,,2x1,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 冰
+2,png,original-xianfu/units/spheal_t3,original-xianfu,spheal,unit-icon,极光海王,158,158,316,316,2x2,,1,,,背包/商店静态图标，画布比例须匹配占格 2x2；冰/水
+2,spine,original-xianfu/spine/spheal_t3,original-xianfu,spheal,unit-spine,极光海王,,,,,2x2,,1,idle|attack|hit|skill,,作画基准高 400px；attack ≤0.45s 且含 fire 事件；弹道元素 冰
+1,png,original-xianfu/units/slime_leaf_t1,original-xianfu,slime_leaf,enemy-icon,迷雾叶怪,72,72,144,144,1x1,,1,,,图鉴/波次预告用图标；草
+1,spine,original-xianfu/spine/slime_leaf_t1,original-xianfu,slime_leaf,enemy-spine,迷雾叶怪,,,,,,,1,idle|attack|hit|skill|walk,,作画基准高 320px；walk 循环 ≈0.5s（速度 12）；草
+1,png,original-xianfu/units/bat_shadow_t1,original-xianfu,bat_shadow,enemy-icon,暗翼妖,72,72,144,144,1x1,,1,,,图鉴/波次预告用图标；毒/飞行
+1,spine,original-xianfu/spine/bat_shadow_t1,original-xianfu,bat_shadow,enemy-spine,暗翼妖,,,,,,,1,idle|attack|hit|skill|walk,,作画基准高 320px；walk 循环 ≈0.5s（速度 17）；毒/飞行
+1,png,original-xianfu/units/golem_rock_t1,original-xianfu,golem_rock,enemy-icon,玄岩傀儡,72,72,144,144,1x1,,1,,,图鉴/波次预告用图标；岩石/地面
+1,spine,original-xianfu/spine/golem_rock_t1,original-xianfu,golem_rock,enemy-spine,玄岩傀儡,,,,,,,1,idle|attack|hit|skill|walk,,作画基准高 320px；walk 循环 ≈0.9s（速度 7.5）；岩石/地面
+1,png,original-xianfu/units/imp_ember_t1,original-xianfu,imp_ember,enemy-icon,火棘小鬼,72,72,144,144,1x1,,1,,,图鉴/波次预告用图标；火
+1,spine,original-xianfu/spine/imp_ember_t1,original-xianfu,imp_ember,enemy-spine,火棘小鬼,,,,,,,1,idle|attack|hit|skill|walk,,作画基准高 320px；walk 循环 ≈0.5s（速度 13.5）；火
+1,png,original-xianfu/units/boss_viper_t1,original-xianfu,boss_viper,Boss-icon,毒瘴妖王,72,72,144,144,1x1,,1,,,图鉴/波次预告用图标；毒/恶
+1,spine,original-xianfu/spine/boss_viper_t1,original-xianfu,boss_viper,Boss-spine,毒瘴妖王,,,,,,,1,idle|attack|hit|skill|walk,,作画基准高 520px；图集 ≤2048×2048；skill = Boss 大招；毒/恶
+2,png,original-xianfu/units/boss_drake_t1,original-xianfu,boss_drake,Boss-icon,赤炎龙皇,72,72,144,144,1x1,,1,,,图鉴/波次预告用图标；火/龙
+2,spine,original-xianfu/spine/boss_drake_t1,original-xianfu,boss_drake,Boss-spine,赤炎龙皇,,,,,,,1,idle|attack|hit|skill|walk,,作画基准高 520px；图集 ≤2048×2048；skill = Boss 大招；火/龙
+1,png,original-xianfu/relics/charcoal,original-xianfu,charcoal,relic-icon,离火炭,72,72,144,144,1x1,,1,,,火系加成 · 费用 3
+1,png,original-xianfu/relics/fire-stone,original-xianfu,fire-stone,relic-icon,朱焰石,72,72,144,144,1x1,,1,,,火系加成 · 费用 4
+1,png,original-xianfu/relics/magnet,original-xianfu,magnet,relic-icon,引雷磁石,72,72,144,144,1x1,,1,,,电系加成 · 费用 3
+1,png,original-xianfu/relics/scope-lens,original-xianfu,scope-lens,relic-icon,锐目天镜,72,72,144,144,1x1,,1,,,全队加成 · 费用 4
+1,png,original-xianfu/relics/miracle-seed,original-xianfu,miracle-seed,relic-icon,青木灵种,72,72,144,144,1x1,,1,,,草系加成 · 费用 3
+1,png,original-xianfu/relics/toxic-orb,original-xianfu,toxic-orb,relic-icon,蚀毒珠,72,72,144,144,1x1,,1,,,毒系加成 · 费用 4
+1,png,original-xianfu/relics/mystic-water,original-xianfu,mystic-water,relic-icon,沧澜水滴,72,72,144,144,1x1,,1,,,水系加成 · 费用 3
+1,png,original-xianfu/relics/leftovers,original-xianfu,leftovers,relic-icon,养元丹,72,72,144,144,1x1,,1,,,全队加成 · 费用 4
+1,png,original-xianfu/relics/lucky-egg,original-xianfu,lucky-egg,relic-icon,福缘蛋,72,72,144,144,1x1,,1,,,全队加成 · 费用 4
+1,png,original-xianfu/relics/quick-claw,original-xianfu,quick-claw,relic-icon,疾风爪,72,72,144,144,1x1,,1,,,全队加成 · 费用 4
+1,png,original-xianfu/relics/focus-band,original-xianfu,focus-band,relic-icon,凝神带,72,72,144,144,1x1,,1,,,全队加成 · 费用 5
+1,png,original-xianfu/relics/shell-bell,original-xianfu,shell-bell,relic-icon,回魂铃,72,72,144,144,1x1,,1,,,全队加成 · 费用 4
+2,png,original-xianfu/buildings/center_lv1,original-xianfu,center,building-icon,破旧草庐,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 水/妖精
+2,png,original-xianfu/buildings/center_lv2,original-xianfu,center,building-icon,聚灵仙府,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 水/妖精
+2,png,original-xianfu/buildings/center_lv3,original-xianfu,center,building-icon,造化天宫,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 水/妖精
+2,spine,original-xianfu/buildings/spine_center,original-xianfu,center,building-spine,破旧草庐 → 聚灵仙府 → 造化天宫,,,,,,,1,idle|work|upgrade,lv1|lv2|lv3,同一骨架内以 lv1/lv2/lv3 三个皮肤切换三阶外观；idle/work 循环，upgrade 单次
+2,png,original-xianfu/buildings/farm_lv1,original-xianfu,farm,building-icon,开垦灵田,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 草/虫
+2,png,original-xianfu/buildings/farm_lv2,original-xianfu,farm,building-icon,百草药圃,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 草/虫
+2,png,original-xianfu/buildings/farm_lv3,original-xianfu,farm,building-icon,蓬莱仙园,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 草/虫
+2,spine,original-xianfu/buildings/spine_farm,original-xianfu,farm,building-spine,开垦灵田 → 百草药圃 → 蓬莱仙园,,,,,,,1,idle|work|upgrade,lv1|lv2|lv3,同一骨架内以 lv1/lv2/lv3 三个皮肤切换三阶外观；idle/work 循环，upgrade 单次
+2,png,original-xianfu/buildings/mine_lv1,original-xianfu,mine,building-icon,采石坑道,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 岩石/地面/电
+2,png,original-xianfu/buildings/mine_lv2,original-xianfu,mine,building-icon,灵石矿脉,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 岩石/地面/电
+2,png,original-xianfu/buildings/mine_lv3,original-xianfu,mine,building-icon,玄晶秘窟,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 岩石/地面/电
+2,spine,original-xianfu/buildings/spine_mine,original-xianfu,mine,building-spine,采石坑道 → 灵石矿脉 → 玄晶秘窟,,,,,,,1,idle|work|upgrade,lv1|lv2|lv3,同一骨架内以 lv1/lv2/lv3 三个皮肤切换三阶外观；idle/work 循环，upgrade 单次
+2,png,original-xianfu/buildings/workshop_lv1,original-xianfu,workshop,building-icon,炼器火炉,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 火/钢
+2,png,original-xianfu/buildings/workshop_lv2,original-xianfu,workshop,building-icon,水车天工坊,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 火/钢
+2,png,original-xianfu/buildings/workshop_lv3,original-xianfu,workshop,building-icon,造化炼宝阁,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 火/钢
+2,spine,original-xianfu/buildings/spine_workshop,original-xianfu,workshop,building-spine,炼器火炉 → 水车天工坊 → 造化炼宝阁,,,,,,,1,idle|work|upgrade,lv1|lv2|lv3,同一骨架内以 lv1/lv2/lv3 三个皮肤切换三阶外观；idle/work 循环，upgrade 单次
+2,png,original-xianfu/buildings/dojo_lv1,original-xianfu,dojo,building-icon,演武石坪,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 格斗/龙
+2,png,original-xianfu/buildings/dojo_lv2,original-xianfu,dojo,building-icon,剑心试炼台,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 格斗/龙
+2,png,original-xianfu/buildings/dojo_lv3,original-xianfu,dojo,building-icon,凌霄战神殿,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 格斗/龙
+2,spine,original-xianfu/buildings/spine_dojo,original-xianfu,dojo,building-spine,演武石坪 → 剑心试炼台 → 凌霄战神殿,,,,,,,1,idle|work|upgrade,lv1|lv2|lv3,同一骨架内以 lv1/lv2/lv3 三个皮肤切换三阶外观；idle/work 循环，upgrade 单次
+2,png,original-xianfu/buildings/altar_lv1,original-xianfu,altar,building-icon,古朴阵盘,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 超能/幽灵
+2,png,original-xianfu/buildings/altar_lv2,original-xianfu,altar,building-icon,八卦星台,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 超能/幽灵
+2,png,original-xianfu/buildings/altar_lv3,original-xianfu,altar,building-icon,太虚观星台,400,400,800,800,,,1,,,庄园场景静态外观（锚点底边中央 0.5/0.1）；亲和 超能/幽灵
+2,spine,original-xianfu/buildings/spine_altar,original-xianfu,altar,building-spine,古朴阵盘 → 八卦星台 → 太虚观星台,,,,,,,1,idle|work|upgrade,lv1|lv2|lv3,同一骨架内以 lv1/lv2/lv3 三个皮肤切换三阶外观；idle/work 循环，upgrade 单次
+1,png,original-xianfu/units/trainer_t1,original-xianfu,trainer,trainer-portrait,庄园主人（修士）,192,192,384,384,,,1,,,UI 头像/立绘（圆形头像框内使用）
+1,spine,original-xianfu/spine/trainer_t1,original-xianfu,trainer,trainer-spine,庄园主人（修士）,,,,,,,1,idle|attack|hit|skill|throw,,作画基准高 400px；attack = 举杖施法，skill = 欢呼（波次突破），throw = 掷精灵球（Boss 捕获）
+2,png,original-xianfu/ranks/rank_1,original-xianfu,rank_1,rank-emblem,段位 1,96,96,192,192,,,1,,,段位/境界徽章，HUD 与渡劫面板共用
+2,png,original-xianfu/ranks/rank_2,original-xianfu,rank_2,rank-emblem,段位 2,96,96,192,192,,,1,,,段位/境界徽章，HUD 与渡劫面板共用
+2,png,original-xianfu/ranks/rank_3,original-xianfu,rank_3,rank-emblem,段位 3,96,96,192,192,,,1,,,段位/境界徽章，HUD 与渡劫面板共用
+2,png,original-xianfu/ranks/rank_4,original-xianfu,rank_4,rank-emblem,段位 4,96,96,192,192,,,1,,,段位/境界徽章，HUD 与渡劫面板共用
+2,png,original-xianfu/ranks/rank_5,original-xianfu,rank_5,rank-emblem,段位 5,96,96,192,192,,,1,,,段位/境界徽章，HUD 与渡劫面板共用
+1,png,common/talents/t-haste-all,common,t-haste-all,talent-card,疾风神韵,200,280,400,560,,,1,,,common · 全队攻击速度提升 15%
+1,png,common/talents/t-dmg-all,common,t-dmg-all,talent-card,聚灵强攻,200,280,400,560,,,1,,,common · 全队伤害提升 18%
+1,png,common/talents/t-crit-all,common,t-crit-all,talent-card,锐眼聚焦,200,280,400,560,,,1,,,common · 全队暴击率提升 12%
+1,png,common/talents/t-wall-heal,common,t-wall-heal,talent-card,翡翠护阵,200,280,400,560,,,1,,,common · 防线立即恢复 35 点耐久
+1,png,common/talents/t-gold-rush,common,t-gold-rush,talent-card,寻宝罗盘,200,280,400,560,,,1,,,common · 立即获得 12 枚局内晶币
+1,png,common/talents/t-fire-mastery,common,t-fire-mastery,talent-card,离火燎原,200,280,400,560,,,1,,,rare · 火系伙伴伤害 +32% · 火系
+1,png,common/talents/t-burn-detonate,common,t-burn-detonate,talent-card,红莲爆燃,200,280,400,560,,,1,,,legend · 灼烧引爆伤害额外提升 50% · 火系
+1,png,common/talents/t-elec-chain,common,t-elec-chain,talent-card,九霄雷链,200,280,400,560,,,1,,,legend · 电系弹射目标额外 +2 · 电系
+1,png,common/talents/t-elec-mastery,common,t-elec-mastery,talent-card,奔雷激荡,200,280,400,560,,,1,,,rare · 电系攻速提升 24% · 电系
+1,png,common/talents/t-grass-poison,common,t-grass-poison,talent-card,万毒噬心,200,280,400,560,,,1,,,legend · 剧毒持续伤害翻倍 · 草系
+1,png,common/talents/t-grass-mastery,common,t-grass-mastery,talent-card,青藤缠绕,200,280,400,560,,,1,,,rare · 草毒伙伴伤害 +30% · 草系
+1,png,common/talents/t-water-shield,common,t-water-shield,talent-card,碧波重盾,200,280,400,560,,,1,,,rare · 水冰流派伤害 +30% 且恢复防线 25 · 水系
+1,png,common/ui/panel_window,common,panel_window,ui-9slice,通用窗口底板,600,800,1200,1600,,,"48,48,48,48",,,
+1,png,common/ui/panel_drawer,common,panel_drawer,ui-9slice,底部抽屉底板,750,900,1500,1800,,,"40,40,40,0",,,底边贴屏幕，无全屏黑幕
+1,png,common/ui/panel_tooltip,common,panel_tooltip,ui-9slice,提示气泡,320,120,640,240,,,"24,24,24,48",,,尾巴在底边中央，底内缩需 ≥ 尾巴高
+1,png,common/ui/panel_mask,common,panel_mask,ui-9slice,局部压暗底,400,400,800,800,,,"16,16,16,16",,,半透明黑 55%，仅用于局部聚焦
+1,png,common/ui/panel_talent,common,panel_talent,ui-9slice,三选一底板,750,420,1500,840,,,"40,40,40,40",,,
+2,png,common/ui/panel_building,common,panel_building,ui-9slice,建筑信息卡,520,360,1040,720,,,"36,36,36,36",,,
+2,png,common/ui/panel_pet_card,common,panel_pet_card,ui-9slice,宠物卡底,160,200,320,400,,,"20,20,20,20",,,
+1,png,common/ui/btn_primary_n,common,btn_primary_n,ui-9slice,主按钮·常态,300,96,600,192,,,"48,32,48,32",,,
+1,png,common/ui/btn_primary_p,common,btn_primary_p,ui-9slice,主按钮·按下,300,96,600,192,,,"48,32,48,32",,,
+1,png,common/ui/btn_primary_d,common,btn_primary_d,ui-9slice,主按钮·禁用,300,96,600,192,,,"48,32,48,32",,,
+1,png,common/ui/btn_secondary_n,common,btn_secondary_n,ui-9slice,次按钮·常态,300,96,600,192,,,"48,32,48,32",,,
+1,png,common/ui/btn_secondary_p,common,btn_secondary_p,ui-9slice,次按钮·按下,300,96,600,192,,,"48,32,48,32",,,
+1,png,common/ui/btn_secondary_d,common,btn_secondary_d,ui-9slice,次按钮·禁用,300,96,600,192,,,"48,32,48,32",,,
+1,png,common/ui/btn_ad_n,common,btn_ad_n,ui-9slice,广告按钮·常态,360,96,720,192,,,"110,32,48,32",,,左侧 96px 为视频图标区，文字区居右
+1,png,common/ui/btn_ad_p,common,btn_ad_p,ui-9slice,广告按钮·按下,360,96,720,192,,,"110,32,48,32",,,左侧 96px 为视频图标区，文字区居右
+1,png,common/ui/btn_ad_d,common,btn_ad_d,ui-9slice,广告按钮·禁用,360,96,720,192,,,"110,32,48,32",,,左侧 96px 为视频图标区，文字区居右
+1,png,common/ui/btn_icon_n,common,btn_icon_n,ui-9slice,圆形图标按钮底·常态,80,80,160,160,,,"24,24,24,24",,,
+1,png,common/ui/btn_icon_p,common,btn_icon_p,ui-9slice,圆形图标按钮底·按下,80,80,160,160,,,"24,24,24,24",,,
+1,png,common/ui/btn_icon_d,common,btn_icon_d,ui-9slice,圆形图标按钮底·禁用,80,80,160,160,,,"24,24,24,24",,,
+2,png,common/ui/btn_buy_n,common,btn_buy_n,ui-9slice,购买/升级小按钮·常态,160,72,320,144,,,"36,24,36,24",,,
+2,png,common/ui/btn_buy_p,common,btn_buy_p,ui-9slice,购买/升级小按钮·按下,160,72,320,144,,,"36,24,36,24",,,
+2,png,common/ui/btn_buy_d,common,btn_buy_d,ui-9slice,购买/升级小按钮·禁用,160,72,320,144,,,"36,24,36,24",,,
+1,png,common/ui/bar_bg,common,bar_bg,ui-9slice,通用进度条底,400,24,800,48,,,"12,12,12,12",,,
+1,png,common/ui/bar_fill,common,bar_fill,ui-9slice,通用进度条填充（白，程序染色）,400,24,800,48,,,"12,12,12,12",,,
+1,png,common/ui/bar_wave_bg,common,bar_wave_bg,ui-9slice,波次进度条底,420,32,840,64,,,"16,16,16,16",,,
+1,png,common/ui/bar_wave_fill,common,bar_wave_fill,ui-9slice,波次进度条填充,420,32,840,64,,,"16,16,16,16",,,
+1,png,common/ui/bar_hp_bg,common,bar_hp_bg,ui-9slice,敌方血条底,120,16,240,32,,,"8,8,8,8",,,
+1,png,common/ui/bar_hp_fill,common,bar_hp_fill,ui-9slice,敌方血条填充（白，程序染色）,120,16,240,32,,,"8,8,8,8",,,
+1,png,common/ui/bar_boss_bg,common,bar_boss_bg,ui-9slice,Boss 血条底,600,36,1200,72,,,"18,18,18,18",,,
+1,png,common/ui/bar_boss_fill,common,bar_boss_fill,ui-9slice,Boss 血条填充,600,36,1200,72,,,"18,18,18,18",,,
+1,png,common/ui/bar_wall_bg,common,bar_wall_bg,ui-9slice,防线耐久条底,500,40,1000,80,,,"20,20,20,20",,,
+1,png,common/ui/bar_wall_fill,common,bar_wall_fill,ui-9slice,防线耐久条填充,500,40,1000,80,,,"20,20,20,20",,,
+1,png,common/ui/bag_cell_normal,common,bag_cell_normal,ui-9slice,背包格底·常态,80,80,160,160,,,"12,12,12,12",,,
+1,png,common/ui/bag_cell_locked,common,bag_cell_locked,ui-9slice,背包格底·未解锁,80,80,160,160,,,"12,12,12,12",,,
+1,png,common/ui/bag_cell_highlight,common,bag_cell_highlight,ui-9slice,背包格底·可放置高亮,80,80,160,160,,,"12,12,12,12",,,
+1,png,common/ui/bag_cell_selected,common,bag_cell_selected,ui-9slice,背包格底·选中,80,80,160,160,,,"12,12,12,12",,,
+1,png,common/ui/bag_footprint_ok,common,bag_footprint_ok,ui-9slice,占格轮廓高亮·合法,80,80,160,160,,,"12,12,12,12",,,拖拽时按 1×2 / 2×1 / 2×2 九宫格拉伸
+1,png,common/ui/bag_footprint_deny,common,bag_footprint_deny,ui-9slice,占格轮廓高亮·非法,80,80,160,160,,,"12,12,12,12",,,拖拽时按 1×2 / 2×1 / 2×2 九宫格拉伸
+1,png,common/ui/bag_tray,common,bag_tray,ui-fixed,能量背包盘（容纳 7×5）,640,460,1280,920,,,,,,
+1,png,common/ui/shop_slot,common,shop_slot,ui-9slice,商店空槽底,224,136,448,272,,,"20,20,20,20",,,
+1,png,common/ui/shop_card_n,common,shop_card_n,ui-9slice,商店卡牌底·常态,224,136,448,272,,,"20,20,20,20",,,
+1,png,common/ui/shop_card_p,common,shop_card_p,ui-9slice,商店卡牌底·按下,224,136,448,272,,,"20,20,20,20",,,
+1,png,common/ui/shop_card_sold,common,shop_card_sold,ui-9slice,商店卡牌底·已售,224,136,448,272,,,"20,20,20,20",,,
+1,png,common/ui/capsule_res,common,capsule_res,ui-9slice,资源胶囊,180,56,360,112,,,"28,20,28,20",,,左侧 56px 为图标槽
+1,png,common/ui/capsule_cost_ok,common,capsule_cost_ok,ui-9slice,消耗胶囊·买得起,120,44,240,88,,,"22,16,22,16",,,
+1,png,common/ui/capsule_cost_deny,common,capsule_cost_deny,ui-9slice,消耗胶囊·不足,120,44,240,88,,,"22,16,22,16",,,
+1,png,common/ui/tag_tier_1,common,tag_tier_1,ui-fixed,阶数角标 I,44,44,88,88,,,,,,
+1,png,common/ui/tag_tier_2,common,tag_tier_2,ui-fixed,阶数角标 II,44,44,88,88,,,,,,
+1,png,common/ui/tag_tier_3,common,tag_tier_3,ui-fixed,阶数角标 III,44,44,88,88,,,,,,
+1,png,common/ui/tag_lock,common,tag_lock,ui-fixed,未解锁锁标,40,40,80,80,,,,,,
+1,png,common/ui/frame_talent_common_n,common,frame_talent_common_n,ui-9slice,天赋卡框·普通·常态,210,300,420,600,,,"24,24,24,24",,,
+1,png,common/ui/frame_talent_common_selected,common,frame_talent_common_selected,ui-9slice,天赋卡框·普通·选中,210,300,420,600,,,"24,24,24,24",,,
+1,png,common/ui/frame_talent_rare_n,common,frame_talent_rare_n,ui-9slice,天赋卡框·稀有·常态,210,300,420,600,,,"24,24,24,24",,,
+1,png,common/ui/frame_talent_rare_selected,common,frame_talent_rare_selected,ui-9slice,天赋卡框·稀有·选中,210,300,420,600,,,"24,24,24,24",,,
+1,png,common/ui/frame_talent_legend_n,common,frame_talent_legend_n,ui-9slice,天赋卡框·传说·常态,210,300,420,600,,,"24,24,24,24",,,
+1,png,common/ui/frame_talent_legend_selected,common,frame_talent_legend_selected,ui-9slice,天赋卡框·传说·选中,210,300,420,600,,,"24,24,24,24",,,
+1,png,common/ui/hud_bar,common,hud_bar,ui-fixed,顶部 HUD 背板,750,108,1500,216,,,,,,
+1,png,common/ui/hud_plaque,common,hud_plaque,ui-9slice,关卡牌（木纹金边）,300,80,600,160,,,"120,24,120,24",,,
+1,png,common/ui/hud_speed_x1,common,hud_speed_x1,ui-fixed,倍速牌 ×1,80,72,160,144,,,,,,
+1,png,common/ui/hud_speed_x2,common,hud_speed_x2,ui-fixed,倍速牌 ×2,80,72,160,144,,,,,,
+1,png,common/ui/wave_node_done,common,wave_node_done,ui-fixed,波次节点·普通·已过,32,32,64,64,,,,,,
+1,png,common/ui/wave_node_current,common,wave_node_current,ui-fixed,波次节点·普通·当前,32,32,64,64,,,,,,
+1,png,common/ui/wave_node_lock,common,wave_node_lock,ui-fixed,波次节点·普通·未到,32,32,64,64,,,,,,
+1,png,common/ui/wave_node_boss_done,common,wave_node_boss_done,ui-fixed,波次节点·Boss·已过,48,48,96,96,,,,,,Q 版鬼脸/面具，禁用写实骷髅
+1,png,common/ui/wave_node_boss_current,common,wave_node_boss_current,ui-fixed,波次节点·Boss·当前,48,48,96,96,,,,,,Q 版鬼脸/面具，禁用写实骷髅
+1,png,common/ui/wave_node_boss_lock,common,wave_node_boss_lock,ui-fixed,波次节点·Boss·未到,48,48,96,96,,,,,,Q 版鬼脸/面具，禁用写实骷髅
+1,png,common/ui/tab_item_n,common,tab_item_n,ui-9slice,页签·常态,160,72,320,144,,,"24,20,24,20",,,
+1,png,common/ui/tab_item_selected,common,tab_item_selected,ui-9slice,页签·选中,160,72,320,144,,,"24,20,24,20",,,
+1,png,common/ui/title_bar,common,title_bar,ui-9slice,标题条,420,88,840,176,,,"120,30,120,30",,,
+1,png,common/ui/divider,common,divider,ui-9slice,分割线,600,8,1200,16,,,"200,4,200,4",,,
+1,png,common/ui/toast_bg,common,toast_bg,ui-9slice,轻提示底,480,80,960,160,,,"32,24,32,24",,,
+2,png,common/ui/bubble_speech,common,bubble_speech,ui-9slice,头顶气泡,200,120,400,240,,,"24,24,24,40",,,
+1,png,common/ui/banner_wave,common,banner_wave,ui-9slice,波次横幅底,500,120,1000,240,,,"120,40,120,40",,,
+1,png,common/ui/boss_warning,common,boss_warning,ui-fixed,Boss 来袭警示条,750,160,1500,320,,,,,,
+2,png,common/ui/pet_slot_n,common,pet_slot_n,ui-9slice,宠物格·常态,96,96,192,192,,,"14,14,14,14",,,
+2,png,common/ui/pet_slot_selected,common,pet_slot_selected,ui-9slice,宠物格·选中,96,96,192,192,,,"14,14,14,14",,,
+2,png,common/ui/job_slot,common,job_slot,ui-9slice,任务队列槽,120,120,240,240,,,"18,18,18,18",,,
+1,png,common/ui/checkbox_on,common,checkbox_on,ui-fixed,复选框·开,48,48,96,96,,,,,,
+1,png,common/ui/checkbox_off,common,checkbox_off,ui-fixed,复选框·关,48,48,96,96,,,,,,
+1,png,common/ui/icon_settings,common,icon_settings,ui-fixed,图标·设置,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_speed,common,icon_speed,ui-fixed,图标·倍速,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_refresh,common,icon_refresh,ui-fixed,图标·刷新,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_close,common,icon_close,ui-fixed,图标·关闭,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_back,common,icon_back,ui-fixed,图标·返回,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_ad_video,common,icon_ad_video,ui-fixed,图标·广告视频,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_pause,common,icon_pause,ui-fixed,图标·暂停,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_bag,common,icon_bag,ui-fixed,图标·背包/商店,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_home,common,icon_home,ui-fixed,图标·庄园/首页,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_gold,common,icon_gold,ui-fixed,图标·晶币,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_berries,common,icon_berries,ui-fixed,图标·树果,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_stone,common,icon_stone,ui-fixed,图标·晶石,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_ball_normal,common,icon_ball_normal,ui-fixed,图标·精灵球,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_ball_great,common,icon_ball_great,ui-fixed,图标·超级球,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_ball_ultra,common,icon_ball_ultra,ui-fixed,图标·高级球,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_capture,common,icon_capture,ui-fixed,图标·捕获,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/icon_evolve_arrow,common,icon_evolve_arrow,ui-fixed,图标·进化箭头,64,64,128,128,,,,,,
+1,png,common/ui/icon_info,common,icon_info,ui-fixed,图标·说明,64,64,128,128,,,,,,功能图标统一 64×64，透明底
+1,png,common/ui/type_fire,common,type_fire,ui-fixed,属性徽章·火,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_water,common,type_water,ui-fixed,属性徽章·水,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_grass,common,type_grass,ui-fixed,属性徽章·草,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_electric,common,type_electric,ui-fixed,属性徽章·电,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_poison,common,type_poison,ui-fixed,属性徽章·毒,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_ice,common,type_ice,ui-fixed,属性徽章·冰,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_steel,common,type_steel,ui-fixed,属性徽章·钢,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_flying,common,type_flying,ui-fixed,属性徽章·飞行,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_rock,common,type_rock,ui-fixed,属性徽章·岩石,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_ground,common,type_ground,ui-fixed,属性徽章·地面,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_dragon,common,type_dragon,ui-fixed,属性徽章·龙,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+1,png,common/ui/type_dark,common,type_dark,ui-fixed,属性徽章·恶,48,48,96,96,,,,,,主色见 ART_BRIEF §3.4 属性色板
+2,png,common/ui/type_fairy,common,type_fairy,ui-fixed,属性徽章·妖精,48,48,96,96,,,,,,建筑亲和用
+2,png,common/ui/type_bug,common,type_bug,ui-fixed,属性徽章·虫,48,48,96,96,,,,,,建筑亲和用
+2,png,common/ui/type_fighting,common,type_fighting,ui-fixed,属性徽章·格斗,48,48,96,96,,,,,,建筑亲和用
+2,png,common/ui/type_psychic,common,type_psychic,ui-fixed,属性徽章·超能,48,48,96,96,,,,,,建筑亲和用
+2,png,common/ui/type_ghost,common,type_ghost,ui-fixed,属性徽章·幽灵,48,48,96,96,,,,,,建筑亲和用
+2,png,common/ui/type_normal,common,type_normal,ui-fixed,属性徽章·一般,48,48,96,96,,,,,,建筑亲和用
+2,png,common/ui/icon_speedup,common,icon_speedup,ui-fixed,图标·加速沙漏,64,64,128,128,,,,,,
+2,png,common/ui/icon_affinity,common,icon_affinity,ui-fixed,图标·亲和星标,64,64,128,128,,,,,,
+2,png,common/ui/icon_assign,common,icon_assign,ui-fixed,图标·派遣,64,64,128,128,,,,,,
+1,fnt,common/font/num_white,common,num_white,art-font,艺术数字·普通伤害·白,,48,,96,,,16,,,字形集 0-9 + - × . % K M（16 个）；交付 .fnt + .png 图集；图集字高 = design_h × 2
+1,fnt,common/font/num_crit,common,num_crit,art-font,艺术数字·暴击·黄（大号）,,64,,128,,,16,,,字形集 0-9 + - × . % K M（16 个）；交付 .fnt + .png 图集；图集字高 = design_h × 2
+1,fnt,common/font/num_gold,common,num_gold,art-font,艺术数字·资源·金,,48,,96,,,16,,,字形集 0-9 + - × . % K M（16 个）；交付 .fnt + .png 图集；图集字高 = design_h × 2
+1,fnt,common/font/num_heal,common,num_heal,art-font,艺术数字·治疗·绿,,48,,96,,,16,,,字形集 0-9 + - × . % K M（16 个）；交付 .fnt + .png 图集；图集字高 = design_h × 2
+1,fnt,common/font/num_red,common,num_red,art-font,艺术数字·防线受损·红,,48,,96,,,16,,,字形集 0-9 + - × . % K M（16 个）；交付 .fnt + .png 图集；图集字高 = design_h × 2
+1,jpg,common/scenes/td_stage_1_bg,common,td_stage_1_bg,scene,秘境 1·翡翠山门试炼 — 远景+中景（不透明）,750,1334,1500,2668,,,1,,,JPG 质量 ≥ 85
+1,png,common/scenes/td_stage_1_ground,common,td_stage_1_ground,scene,秘境 1 — 路面与舞台地面（带透明）,750,560,1500,1120,,,1,,,对应舞台区 y=107~667，预留低对比可行走带
+1,jpg,common/scenes/td_stage_1_bagzone,common,td_stage_1_bagzone,scene,秘境 1 — 背包构筑区底纹（不透明）,750,667,1500,1334,,,1,,,JPG；对应 y=667~1334
+1,png,common/scenes/td_stage_1_wall,common,td_stage_1_wall,scene,秘境 1 — 防线（城墙/法阵）,750,240,1500,480,,,1,,,带透明；训练家与出战精灵站位处
+1,png,common/scenes/td_stage_1_fg,common,td_stage_1_fg,scene,秘境 1 — 前景遮挡带（可选）,750,420,1500,840,,,1,,,带透明；仅舞台区顶部与两侧，不得遮挡路面中心
+2,jpg,common/scenes/td_stage_2_bg,common,td_stage_2_bg,scene,秘境 2·雷鸣海岸秘境 — 远景+中景,750,1334,1500,2668,,,1,,,JPG
+2,png,common/scenes/td_stage_2_ground,common,td_stage_2_ground,scene,秘境 2 — 路面与舞台地面,750,560,1500,1120,,,1,,,带透明
+2,jpg,common/scenes/td_stage_2_bagzone,common,td_stage_2_bagzone,scene,秘境 2 — 背包构筑区底纹,750,667,1500,1334,,,1,,,JPG
+2,png,common/scenes/td_stage_2_wall,common,td_stage_2_wall,scene,秘境 2 — 防线,750,240,1500,480,,,1,,,带透明
+2,jpg,common/scenes/manor_bg,common,manor_bg,scene,庄园主场景 — 天空/远山（不透明）,750,1334,1500,2668,,,1,,,JPG
+2,png,common/scenes/manor_ground,common,manor_ground,scene,庄园主场景 — 地面（含 6 个建筑地基位）,750,1334,1500,2668,,,1,,,带透明；地基位坐标见 ART_BRIEF §5.4
+2,png,common/scenes/manor_fg,common,manor_fg,scene,庄园主场景 — 前景带,750,400,1500,800,,,1,,,带透明
+2,png,common/scenes/manor_deco_01,common,manor_deco_01,scene,庄园装饰小件 1/8,160,160,320,320,,,1,,,带透明；栅栏/石灯/花丛/木牌等
+2,png,common/scenes/manor_deco_02,common,manor_deco_02,scene,庄园装饰小件 2/8,160,160,320,320,,,1,,,带透明；栅栏/石灯/花丛/木牌等
+2,png,common/scenes/manor_deco_03,common,manor_deco_03,scene,庄园装饰小件 3/8,160,160,320,320,,,1,,,带透明；栅栏/石灯/花丛/木牌等
+2,png,common/scenes/manor_deco_04,common,manor_deco_04,scene,庄园装饰小件 4/8,160,160,320,320,,,1,,,带透明；栅栏/石灯/花丛/木牌等
+2,png,common/scenes/manor_deco_05,common,manor_deco_05,scene,庄园装饰小件 5/8,160,160,320,320,,,1,,,带透明；栅栏/石灯/花丛/木牌等
+2,png,common/scenes/manor_deco_06,common,manor_deco_06,scene,庄园装饰小件 6/8,160,160,320,320,,,1,,,带透明；栅栏/石灯/花丛/木牌等
+2,png,common/scenes/manor_deco_07,common,manor_deco_07,scene,庄园装饰小件 7/8,160,160,320,320,,,1,,,带透明；栅栏/石灯/花丛/木牌等
+2,png,common/scenes/manor_deco_08,common,manor_deco_08,scene,庄园装饰小件 8/8,160,160,320,320,,,1,,,带透明；栅栏/石灯/花丛/木牌等
+1,sequence,common/fx/proj_fire,common,proj_fire,fx-sequence,弹体·火,64,64,128,128,,4,1,,,朝向：自下而上（可程序旋转）
+1,sequence,common/fx/muzzle_fire,common,muzzle_fire,fx-sequence,施法闪光·火,128,128,256,256,,4,1,,,
+1,sequence,common/fx/impact_fire,common,impact_fire,fx-sequence,命中爆点·火,128,128,256,256,,6,1,,,
+1,sequence,common/fx/proj_electric,common,proj_electric,fx-sequence,弹体·电,64,64,128,128,,4,1,,,朝向：自下而上（可程序旋转）
+1,sequence,common/fx/muzzle_electric,common,muzzle_electric,fx-sequence,施法闪光·电,128,128,256,256,,4,1,,,
+1,sequence,common/fx/impact_electric,common,impact_electric,fx-sequence,命中爆点·电,128,128,256,256,,6,1,,,
+1,sequence,common/fx/proj_grass,common,proj_grass,fx-sequence,弹体·草,64,64,128,128,,4,1,,,朝向：自下而上（可程序旋转）
+1,sequence,common/fx/muzzle_grass,common,muzzle_grass,fx-sequence,施法闪光·草,128,128,256,256,,4,1,,,
+1,sequence,common/fx/impact_grass,common,impact_grass,fx-sequence,命中爆点·草,128,128,256,256,,6,1,,,
+1,sequence,common/fx/proj_water,common,proj_water,fx-sequence,弹体·水,64,64,128,128,,4,1,,,朝向：自下而上（可程序旋转）
+1,sequence,common/fx/muzzle_water,common,muzzle_water,fx-sequence,施法闪光·水,128,128,256,256,,4,1,,,
+1,sequence,common/fx/impact_water,common,impact_water,fx-sequence,命中爆点·水,128,128,256,256,,6,1,,,
+2,sequence,common/fx/proj_poison,common,proj_poison,fx-sequence,弹体·毒,64,64,128,128,,4,1,,,ekans=毒 / spheal=冰：types[0] 决定弹道元素
+2,sequence,common/fx/muzzle_poison,common,muzzle_poison,fx-sequence,施法闪光·毒,128,128,256,256,,4,1,,,
+2,sequence,common/fx/impact_poison,common,impact_poison,fx-sequence,命中爆点·毒,128,128,256,256,,6,1,,,
+2,sequence,common/fx/proj_ice,common,proj_ice,fx-sequence,弹体·冰,64,64,128,128,,4,1,,,ekans=毒 / spheal=冰：types[0] 决定弹道元素
+2,sequence,common/fx/muzzle_ice,common,muzzle_ice,fx-sequence,施法闪光·冰,128,128,256,256,,4,1,,,
+2,sequence,common/fx/impact_ice,common,impact_ice,fx-sequence,命中爆点·冰,128,128,256,256,,6,1,,,
+1,sequence,common/fx/chain_arc,common,chain_arc,fx-sequence,雷电链（紫金，横向可平铺）,256,64,512,128,,4,1,,,ViewBridge.playChainArc：紫/金电弧
+1,sequence,common/fx/chain_node,common,chain_node,fx-sequence,电光节点,64,64,128,128,,4,1,,,
+1,sequence,common/fx/skill_fire_lotus,common,skill_fire_lotus,fx-sequence,烈焰莲花（灼烧引爆）,384,384,768,768,,10,1,,,对应 burn_detonate
+1,sequence,common/fx/skill_thunder_chain,common,skill_thunder_chain,fx-sequence,九霄雷链（电系技能）,320,320,640,640,,8,1,,,
+1,sequence,common/fx/skill_poison_mist,common,skill_poison_mist,fx-sequence,万毒噬心（草毒技能）,320,320,640,640,,8,1,,,
+1,sequence,common/fx/skill_water_shield,common,skill_water_shield,fx-sequence,碧波重盾（水系技能）,256,320,512,640,,8,1,,,对应 wall_heal
+1,sequence,common/fx/heal_aura,common,heal_aura,fx-sequence,回复光环,256,256,512,512,,6,1,,,对应 wall_heal
+1,sequence,common/fx/crit_star,common,crit_star,fx-sequence,暴击星芒,192,192,384,384,,6,1,,,
+1,sequence,common/fx/hit_spark,common,hit_spark,fx-sequence,普通命中小火花（白，程序染色）,96,96,192,192,,4,1,,,
+1,sequence,common/fx/defeat_poof,common,defeat_poof,fx-sequence,击破烟消,128,128,256,256,,6,1,,,对应 enemy_defeated
+1,sequence,common/fx/coin_fly,common,coin_fly,fx-sequence,金币飞行动画,48,48,96,96,,6,1,,,击杀后飞向 HUD 晶币胶囊
+1,sequence,common/fx/thunder_revive,common,thunder_revive,fx-sequence,天雷复活（全屏舞台）,750,560,1500,1120,,12,1,,,对应 thunder_revive 广告点
+1,sequence,common/fx/flash_white,common,flash_white,fx-sequence,屏幕闪白,750,1334,1500,2668,,1,1,,,
+1,sequence,common/fx/merge_evolve,common,merge_evolve,fx-sequence,金色进化光环,256,256,512,512,,10,1,,,对应 playMergeEvolve
+1,sequence,common/fx/evolve_column,common,evolve_column,fx-sequence,进化光柱,200,500,400,1000,,8,1,,,
+1,sequence,common/fx/synergy_line_fire,common,synergy_line_fire,fx-sequence,共鸣流光·火,64,24,128,48,,4,1,,,横向可平铺；对应 syncSynergyLines
+1,sequence,common/fx/synergy_line_electric,common,synergy_line_electric,fx-sequence,共鸣流光·电,64,24,128,48,,4,1,,,横向可平铺；对应 syncSynergyLines
+1,sequence,common/fx/synergy_line_grass,common,synergy_line_grass,fx-sequence,共鸣流光·草,64,24,128,48,,4,1,,,横向可平铺；对应 syncSynergyLines
+1,sequence,common/fx/synergy_line_water,common,synergy_line_water,fx-sequence,共鸣流光·水,64,24,128,48,,4,1,,,横向可平铺；对应 syncSynergyLines
+1,sequence,common/fx/synergy_node,common,synergy_node,fx-sequence,共鸣端点光点,32,32,64,64,,4,1,,,
+1,sequence,common/fx/capture_beam,common,capture_beam,fx-sequence,捕获光束,320,320,640,640,,8,1,,,对应 boss_capture
+1,sequence,common/fx/capture_star,common,capture_star,fx-sequence,捕获成功星芒,256,256,512,512,,8,1,,,
+1,sequence,common/fx/capture_break,common,capture_break,fx-sequence,捕获失败破裂,256,256,512,512,,6,1,,,
+1,sequence,common/fx/wall_dust,common,wall_dust,fx-sequence,防线受击尘土,192,128,384,256,,5,1,,,对应 wall_hit
+1,png,common/fx/wall_crack,common,wall_crack,fx-static,防线裂纹叠层（黑，半透明）,750,240,1500,480,,,1,,,
+1,png,common/fx/status_burn,common,status_burn,fx-static,状态图标·灼烧,48,48,96,96,,,1,,,悬于敌怪头顶，程序做浮动
+1,png,common/fx/status_poison,common,status_poison,fx-static,状态图标·剧毒,48,48,96,96,,,1,,,悬于敌怪头顶，程序做浮动
+1,png,common/fx/status_slow,common,status_slow,fx-static,状态图标·冰缓,48,48,96,96,,,1,,,悬于敌怪头顶，程序做浮动
+1,png,common/fx/status_shock,common,status_shock,fx-static,状态图标·麻痹,48,48,96,96,,,1,,,悬于敌怪头顶，程序做浮动
+1,png,common/fx/summon_circle,common,summon_circle,fx-static,出战法阵底（白，程序染色）,240,240,480,480,,,1,,,
+2,sequence,common/fx/build_upgrade,common,build_upgrade,fx-sequence,建筑升级光柱,320,480,640,960,,10,1,,,
+2,sequence,common/fx/harvest_bubble,common,harvest_bubble,fx-sequence,收获气泡,96,96,192,192,,6,1,,,
+2,png,common/fx/work_hammer,common,work_hammer,fx-static,打工气泡·打工·锤子,64,64,128,128,,,1,,,
+2,png,common/fx/work_sweat,common,work_sweat,fx-static,打工气泡·打工·汗水,64,64,128,128,,,1,,,
+2,png,common/fx/work_zzz,common,work_zzz,fx-static,打工气泡·打工·瞌睡,64,64,128,128,,,1,,,
+2,sequence,common/fx/rank_breakthrough,common,rank_breakthrough,fx-sequence,渡劫突破（全屏）,750,1334,1500,2668,,16,1,,,
+2,sequence,common/fx/gacha_pull,common,gacha_pull,fx-sequence,祈愿十连（全屏）,750,1334,1500,2668,,12,1,,,
+2,sequence,common/fx/stage_clear,common,stage_clear,fx-sequence,关卡凯旋横幅特效,750,400,1500,800,,10,1,,,
+2,sequence,common/fx/pet_levelup,common,pet_levelup,fx-sequence,精灵升级光效,192,192,384,384,,8,1,,,

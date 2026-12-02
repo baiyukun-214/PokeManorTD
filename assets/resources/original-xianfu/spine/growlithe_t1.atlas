@@ -1,0 +1,96 @@
+growlithe_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 894, 786
+  orig: 894, 786
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 1, 789
+  size: 180, 196
+  orig: 180, 196
+  offset: 0, 0
+  index: -1
+leg_fl
+  rotate: false
+  xy: 1729, 1
+  size: 90, 204
+  orig: 90, 204
+  offset: 0, 0
+  index: -1
+leg_bl
+  rotate: false
+  xy: 1821, 1
+  size: 90, 204
+  orig: 90, 204
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1345, 1
+  size: 382, 330
+  orig: 382, 330
+  offset: 0, 0
+  index: -1
+leg_fr
+  rotate: false
+  xy: 183, 789
+  size: 90, 180
+  orig: 90, 180
+  offset: 0, 0
+  index: -1
+leg_br
+  rotate: false
+  xy: 275, 789
+  size: 90, 180
+  orig: 90, 180
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 813, 789
+  size: 134, 160
+  orig: 134, 160
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 897, 1
+  size: 446, 430
+  orig: 446, 430
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 949, 789
+  size: 288, 146
+  orig: 288, 146
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 657, 789
+  size: 154, 166
+  orig: 154, 166
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1239, 789
+  size: 288, 115
+  orig: 288, 115
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 367, 789
+  size: 288, 172
+  orig: 288, 172
+  offset: 0, 0
+  index: -1

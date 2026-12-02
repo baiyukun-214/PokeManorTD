@@ -1,0 +1,89 @@
+bat_shadow_t1.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 1, 1
+  size: 716, 632
+  orig: 716, 632
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 431, 635
+  size: 251, 242
+  orig: 251, 242
+  offset: 0, 0
+  index: -1
+wing_far
+  rotate: false
+  xy: 1216, 1
+  size: 492, 386
+  orig: 492, 386
+  offset: 0, 0
+  index: -1
+foot_l
+  rotate: false
+  xy: 361, 977
+  size: 74, 110
+  orig: 74, 110
+  offset: 0, 0
+  index: -1
+foot_r
+  rotate: false
+  xy: 437, 977
+  size: 74, 110
+  orig: 74, 110
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 719, 1
+  size: 495, 510
+  orig: 495, 510
+  offset: 0, 0
+  index: -1
+wing_near
+  rotate: false
+  xy: 1, 635
+  size: 428, 340
+  orig: 428, 340
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 1574, 635
+  size: 152, 166
+  orig: 152, 166
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 1214, 635
+  size: 358, 168
+  orig: 358, 168
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 1044, 635
+  size: 168, 186
+  orig: 168, 186
+  offset: 0, 0
+  index: -1
+face_blink
+  rotate: false
+  xy: 1, 977
+  size: 358, 136
+  orig: 358, 136
+  offset: 0, 0
+  index: -1
+face_open
+  rotate: false
+  xy: 684, 635
+  size: 358, 196
+  orig: 358, 196
+  offset: 0, 0
+  index: -1
