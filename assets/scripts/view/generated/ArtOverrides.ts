@@ -10,4 +10,7 @@ export const ART_OVERRIDES: Readonly<Record<string, ArtOverride | undefined>> = 
   'common/scenes/manor_bg': {"w":1500,"h":2668},
   'original-xianfu/buildings/altar_lv1': {"w":800,"h":800},
   'original-xianfu/buildings/center_lv1': {"w":800,"h":800},
+  'original-xianfu/buildings/dojo_lv1': {"w":800,"h":800},
+  'original-xianfu/buildings/farm_lv1': {"w":800,"h":800},
+  'original-xianfu/buildings/workshop_lv1': {"w":800,"h":800},
 };
